@@ -1,0 +1,574 @@
+Transaction_ID,Date,Month,Customer_ID,Branch_ID,Branch_Name,City,Province,Product_ID,Product_Name,Category,Supplier,Quantity,Unit_Price,List_Price,Discount_Applied,Total_Sales,Basket_Class,Payment_Method
+TXN00209,2026-01-01,2026-01,C0072,BR02,Menlyn Park,Pretoria,Gauteng,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,79.99,79.99,No,79.99,Low value,EFT
+TXN00320,2026-01-01,2026-01,GUEST,BR08,Mimosa Mall,Bloemfontein,Free State,P025,Body Lotion 400ml,Personal Care,Unilever SA,1,89.99,89.99,No,89.99,Low value,Cash
+TXN00118,2026-01-02,2026-01,C0036,BR01,Sandton City,Johannesburg,Gauteng,P001,White Bread 700g,Bakery,Tiger Brands,6,18.99,18.99,No,113.94,Medium value,SnapScan
+TXN00126,2026-01-02,2026-01,C0125,BR08,Mimosa Mall,Bloemfontein,Free State,P002,Brown Bread 700g,Bakery,Unilever SA,2,17.49,17.49,No,34.98,Low value,SnapScan
+TXN00174,2026-01-02,2026-01,C0065,BR01,Sandton City,Johannesburg,Gauteng,P004,Cheddar Cheese 900g,Dairy,Clover,6,129.99,129.99,No,779.94,High value,Cash
+TXN00229,2026-01-02,2026-01,C0084,BR05,Boardwalk,Gqeberha,Eastern Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,3,39.99,39.99,No,119.97,Medium value,SnapScan
+TXN00180,2026-01-03,2026-01,C0142,BR06,Mall of the North,Polokwane,Limpopo,P022,Toilet Paper 18s,Household,Pioneer Foods,2,116.99,129.99,Yes,233.98,Medium value,SnapScan
+TXN00540,2026-01-04,2026-01,C0145,BR05,Boardwalk,Gqeberha,Eastern Cape,P002,Brown Bread 700g,Bakery,Unilever SA,1,16.62,17.49,Yes,16.62,Low value,Cash
+TXN00555,2026-01-04,2026-01,C0139,BR02,Menlyn Park,Pretoria,Gauteng,P022,Toilet Paper 18s,Household,Pioneer Foods,6,116.99,129.99,Yes,701.94,High value,EFT
+TXN00225,2026-01-06,2026-01,C0160,BR07,Riverside Mall,Mbombela,Mpumalanga,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,4,34.99,34.99,No,139.96,Medium value,EFT
+TXN00498,2026-01-06,2026-01,C0160,BR07,Riverside Mall,Mbombela,Mpumalanga,P023,Toothpaste 100ml,Personal Care,Tiger Brands,6,28.49,29.99,Yes,170.94,Medium value,SnapScan
+TXN00050,2026-01-07,2026-01,GUEST,BR06,Mall of the North,Polokwane,Limpopo,P020,Laundry Powder 2kg,Household,Clover,5,89.99,89.99,No,449.95,Medium value,SnapScan
+TXN00164,2026-01-07,2026-01,C0171,BR08,Mimosa Mall,Bloemfontein,Free State,P010,Rooibos Tea 80s,Beverages,Tiger Brands,2,42.74,44.99,Yes,85.48,Low value,EFT
+TXN00470,2026-01-08,2026-01,C0121,BR04,Gateway,Durban,KwaZulu-Natal,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,Card
+TXN00489,2026-01-08,2026-01,C0099,BR03,V&A Waterfront,Cape Town,Western Cape,P012,Orange Juice 2L,Beverages,Local Farms Co-op,3,39.99,39.99,No,119.97,Medium value,Card
+TXN00330,2026-01-09,2026-01,C0170,BR07,Riverside Mall,Mbombela,Mpumalanga,P004,Cheddar Cheese 900g,Dairy,Clover,2,129.99,129.99,No,259.98,Medium value,EFT
+TXN00350,2026-01-09,2026-01,C0072,BR01,Sandton City,Johannesburg,Gauteng,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,1,104.49,109.99,Yes,104.49,Medium value,EFT
+TXN00183,2026-01-10,2026-01,GUEST,BR05,Boardwalk,Gqeberha,Eastern Cape,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,4,69.99,69.99,No,279.96,Medium value,Unknown
+TXN00275,2026-01-10,2026-01,C0139,BR01,Sandton City,Johannesburg,Gauteng,P010,Rooibos Tea 80s,Beverages,Tiger Brands,1,44.99,44.99,No,44.99,Low value,Cash
+TXN00092,2026-01-11,2026-01,C0172,BR06,Mall of the North,Polokwane,Limpopo,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,6,109.99,109.99,No,659.94,High value,EFT
+TXN00329,2026-01-11,2026-01,C0089,BR03,V&A Waterfront,Cape Town,Western Cape,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,1,49.49,54.99,Yes,49.49,Low value,SnapScan
+TXN00014,2026-01-12,2026-01,C0002,BR01,Sandton City,Johannesburg,Gauteng,P004,Cheddar Cheese 900g,Dairy,Clover,3,129.99,129.99,No,389.97,Medium value,Card
+TXN00270,2026-01-12,2026-01,C0161,BR08,Mimosa Mall,Bloemfontein,Free State,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,Card
+TXN00312,2026-01-12,2026-01,C0008,BR07,Riverside Mall,Mbombela,Mpumalanga,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,1,54.99,54.99,No,54.99,Low value,Card
+TXN00373,2026-01-12,2026-01,C0151,BR01,Sandton City,Johannesburg,Gauteng,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,35.99,39.99,Yes,35.99,Low value,EFT
+TXN00033,2026-01-13,2026-01,C0117,BR06,Mall of the North,Polokwane,Limpopo,P005,Plain Yoghurt 1kg,Dairy,Clover,1,42.5,42.5,No,42.5,Low value,EFT
+TXN00387,2026-01-13,2026-01,C0048,BR08,Mimosa Mall,Bloemfontein,Free State,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,Cash
+TXN00054,2026-01-14,2026-01,C0150,BR03,V&A Waterfront,Cape Town,Western Cape,P005,Plain Yoghurt 1kg,Dairy,Clover,1,42.5,42.5,No,42.5,Low value,SnapScan
+TXN00114,2026-01-14,2026-01,C0016,BR08,Mimosa Mall,Bloemfontein,Free State,P003,Full Cream Milk 2L,Dairy,Unilever SA,1,33.29,36.99,Yes,33.29,Low value,SnapScan
+TXN00336,2026-01-14,2026-01,C0040,BR04,Gateway,Durban,KwaZulu-Natal,P021,Dishwashing Liquid 750ml,Household,Clover,5,32.99,32.99,No,164.95,Medium value,SnapScan
+TXN00181,2026-01-15,2026-01,C0144,BR02,Menlyn Park,Pretoria,Gauteng,P023,Toothpaste 100ml,Personal Care,Tiger Brands,5,29.99,29.99,No,149.95,Medium value,Unknown
+TXN00514,2026-01-16,2026-01,C0038,BR01,Sandton City,Johannesburg,Gauteng,P011,Instant Coffee 200g,Beverages,Clover,1,99.99,99.99,No,99.99,Low value,Card
+TXN00124,2026-01-17,2026-01,C0024,BR03,V&A Waterfront,Cape Town,Western Cape,P005,Plain Yoghurt 1kg,Dairy,Clover,2,42.5,42.5,No,85.0,Low value,Card
+TXN00280,2026-01-18,2026-01,C0107,BR05,Boardwalk,Gqeberha,Eastern Cape,P020,Laundry Powder 2kg,Household,Clover,3,80.99,89.99,Yes,242.97,Medium value,SnapScan
+TXN00442,2026-01-18,2026-01,C0042,BR04,Gateway,Durban,KwaZulu-Natal,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,EFT
+TXN00228,2026-01-19,2026-01,C0171,BR05,Boardwalk,Gqeberha,Eastern Cape,P005,Plain Yoghurt 1kg,Dairy,Clover,1,38.25,42.5,Yes,38.25,Low value,SnapScan
+TXN00358,2026-01-19,2026-01,C0115,BR08,Mimosa Mall,Bloemfontein,Free State,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,6,54.99,54.99,No,329.94,Medium value,Cash
+TXN00502,2026-01-19,2026-01,C0139,BR01,Sandton City,Johannesburg,Gauteng,P025,Body Lotion 400ml,Personal Care,Unilever SA,2,89.99,89.99,No,179.98,Medium value,Cash
+TXN00250,2026-01-21,2026-01,C0122,BR04,Gateway,Durban,KwaZulu-Natal,P005,Plain Yoghurt 1kg,Dairy,Clover,4,42.5,42.5,No,170.0,Medium value,Cash
+TXN00448,2026-01-21,2026-01,C0083,BR08,Mimosa Mall,Bloemfontein,Free State,P022,Toilet Paper 18s,Household,Pioneer Foods,1,116.99,129.99,Yes,116.99,Medium value,Cash
+TXN00506,2026-01-21,2026-01,C0112,BR07,Riverside Mall,Mbombela,Mpumalanga,P005,Plain Yoghurt 1kg,Dairy,Clover,2,42.5,42.5,No,85.0,Low value,Cash
+TXN00519,2026-01-22,2026-01,C0159,BR05,Boardwalk,Gqeberha,Eastern Cape,P011,Instant Coffee 200g,Beverages,Clover,6,99.99,99.99,No,599.94,High value,Card
+TXN00559,2026-01-23,2026-01,C0087,BR05,Boardwalk,Gqeberha,Eastern Cape,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,2,31.49,34.99,Yes,62.98,Low value,Cash
+TXN00144,2026-01-24,2026-01,C0146,BR03,V&A Waterfront,Cape Town,Western Cape,P008,Sunflower Oil 2L,Groceries,Unilever SA,4,79.99,79.99,No,319.96,Medium value,Card
+TXN00148,2026-01-24,2026-01,C0067,BR07,Riverside Mall,Mbombela,Mpumalanga,P025,Body Lotion 400ml,Personal Care,Unilever SA,4,89.99,89.99,No,359.96,Medium value,Card
+TXN00060,2026-01-25,2026-01,C0161,BR03,V&A Waterfront,Cape Town,Western Cape,P010,Rooibos Tea 80s,Beverages,Tiger Brands,2,42.74,44.99,Yes,85.48,Low value,Card
+TXN00187,2026-01-26,2026-01,C0011,BR04,Gateway,Durban,KwaZulu-Natal,P017,Bananas 1kg,Fresh Produce,Clover,5,24.99,24.99,No,124.95,Medium value,EFT
+TXN00466,2026-01-27,2026-01,C0031,BR01,Sandton City,Johannesburg,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,1,66.49,69.99,Yes,66.49,Low value,Card
+TXN00216,2026-01-28,2026-01,C0153,BR02,Menlyn Park,Pretoria,Gauteng,P001,White Bread 700g,Bakery,Tiger Brands,1,18.04,18.99,Yes,18.04,Low value,SnapScan
+TXN00405,2026-01-28,2026-01,C0045,BR06,Mall of the North,Polokwane,Limpopo,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,69.99,69.99,No,139.98,Medium value,Cash
+TXN00587,2026-01-28,2026-01,C0107,BR06,Mall of the North,Polokwane,Limpopo,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,2,149.99,149.99,No,299.98,Medium value,Cash
+TXN00002,2026-01-29,2026-01,C0007,BR01,Sandton City,Johannesburg,Gauteng,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,1,142.49,149.99,Yes,142.49,Medium value,EFT
+TXN00051,2026-01-29,2026-01,C0037,BR01,Sandton City,Johannesburg,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,6,62.99,69.99,Yes,377.94,Medium value,EFT
+TXN00321,2026-01-29,2026-01,C0042,BR03,V&A Waterfront,Cape Town,Western Cape,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,31.49,34.99,Yes,31.49,Low value,EFT
+TXN00485,2026-01-29,2026-01,C0147,BR01,Sandton City,Johannesburg,Gauteng,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,Unknown
+TXN00389,2026-01-30,2026-01,C0030,BR02,Menlyn Park,Pretoria,Gauteng,P013,Cola 2L,Beverages,Unilever SA,5,25.64,26.99,Yes,128.2,Medium value,Cash
+TXN00372,2026-02-01,2026-02,C0124,BR05,Boardwalk,Gqeberha,Eastern Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,3,37.99,39.99,Yes,113.97,Medium value,EFT
+TXN00584,2026-02-01,2026-02,C0100,BR03,V&A Waterfront,Cape Town,Western Cape,P022,Toilet Paper 18s,Household,Pioneer Foods,1,129.99,129.99,No,129.99,Medium value,SnapScan
+TXN00063,2026-02-02,2026-02,C0099,BR01,Sandton City,Johannesburg,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,6,69.99,69.99,No,419.94,Medium value,SnapScan
+TXN00071,2026-02-02,2026-02,C0112,BR03,V&A Waterfront,Cape Town,Western Cape,P023,Toothpaste 100ml,Personal Care,Tiger Brands,1,29.99,29.99,No,29.99,Low value,Card
+TXN00355,2026-02-02,2026-02,C0143,BR04,Gateway,Durban,KwaZulu-Natal,P002,Brown Bread 700g,Bakery,Unilever SA,1,17.49,17.49,No,17.49,Low value,Card
+TXN00524,2026-02-02,2026-02,C0171,BR02,Menlyn Park,Pretoria,Gauteng,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,37.99,39.99,Yes,37.99,Low value,Cash
+TXN00179,2026-02-03,2026-02,C0042,BR06,Mall of the North,Polokwane,Limpopo,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,4,35.99,39.99,Yes,143.96,Medium value,SnapScan
+TXN00217,2026-02-03,2026-02,C0089,BR01,Sandton City,Johannesburg,Gauteng,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,3,31.49,34.99,Yes,94.47,Low value,EFT
+TXN00264,2026-02-03,2026-02,C0114,BR07,Riverside Mall,Mbombela,Mpumalanga,P020,Laundry Powder 2kg,Household,Clover,3,89.99,89.99,No,269.97,Medium value,SnapScan
+TXN00575,2026-02-03,2026-02,C0166,BR03,V&A Waterfront,Cape Town,Western Cape,P011,Instant Coffee 200g,Beverages,Clover,2,99.99,99.99,No,199.98,Medium value,Cash
+TXN00122,2026-02-04,2026-02,C0141,BR05,Boardwalk,Gqeberha,Eastern Cape,P004,Cheddar Cheese 900g,Dairy,Clover,2,116.99,129.99,Yes,233.98,Medium value,Cash
+TXN00171,2026-02-04,2026-02,C0088,BR06,Mall of the North,Polokwane,Limpopo,P013,Cola 2L,Beverages,Unilever SA,2,24.29,26.99,Yes,48.58,Low value,Card
+TXN00186,2026-02-04,2026-02,C0111,BR08,Mimosa Mall,Bloemfontein,Free State,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,4,47.99,47.99,No,191.96,Medium value,Card
+TXN00101,2026-02-05,2026-02,C0059,BR06,Mall of the North,Polokwane,Limpopo,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,69.99,69.99,No,139.98,Medium value,Cash
+TXN00143,2026-02-05,2026-02,C0104,BR07,Riverside Mall,Mbombela,Mpumalanga,P002,Brown Bread 700g,Bakery,Unilever SA,1,17.49,17.49,No,17.49,Low value,Cash
+TXN00383,2026-02-05,2026-02,C0027,BR01,Sandton City,Johannesburg,Gauteng,P023,Toothpaste 100ml,Personal Care,Tiger Brands,1,26.99,29.99,Yes,26.99,Low value,Cash
+TXN00042,2026-02-06,2026-02,C0164,BR06,Mall of the North,Polokwane,Limpopo,P008,Sunflower Oil 2L,Groceries,Unilever SA,6,79.99,79.99,No,479.94,Medium value,Unknown
+TXN00335,2026-02-06,2026-02,C0163,BR02,Menlyn Park,Pretoria,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,1,69.99,69.99,No,69.99,Low value,SnapScan
+TXN00057,2026-02-07,2026-02,GUEST,BR07,Riverside Mall,Mbombela,Mpumalanga,P008,Sunflower Oil 2L,Groceries,Unilever SA,3,79.99,79.99,No,239.97,Medium value,Unknown
+TXN00597,2026-02-07,2026-02,C0071,BR03,V&A Waterfront,Cape Town,Western Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,Card
+TXN00400,2026-02-08,2026-02,C0079,BR07,Riverside Mall,Mbombela,Mpumalanga,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,3,34.99,34.99,No,104.97,Medium value,Cash
+TXN00435,2026-02-08,2026-02,C0072,BR02,Menlyn Park,Pretoria,Gauteng,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,34.99,34.99,No,34.99,Low value,Card
+TXN00098,2026-02-09,2026-02,C0151,BR05,Boardwalk,Gqeberha,Eastern Cape,P015,Beef Mince 1kg,Meat,Unilever SA,4,119.99,119.99,No,479.96,Medium value,Card
+TXN00251,2026-02-09,2026-02,C0117,BR01,Sandton City,Johannesburg,Gauteng,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,2,54.99,54.99,No,109.98,Medium value,SnapScan
+TXN00429,2026-02-09,2026-02,C0007,BR01,Sandton City,Johannesburg,Gauteng,P010,Rooibos Tea 80s,Beverages,Tiger Brands,4,44.99,44.99,No,179.96,Medium value,Cash
+TXN00093,2026-02-10,2026-02,C0113,BR05,Boardwalk,Gqeberha,Eastern Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,4,35.99,39.99,Yes,143.96,Medium value,SnapScan
+TXN00268,2026-02-10,2026-02,C0064,BR07,Riverside Mall,Mbombela,Mpumalanga,P022,Toilet Paper 18s,Household,Pioneer Foods,2,129.99,129.99,No,259.98,Medium value,EFT
+TXN00189,2026-02-11,2026-02,C0092,BR07,Riverside Mall,Mbombela,Mpumalanga,P003,Full Cream Milk 2L,Dairy,Unilever SA,4,36.99,36.99,No,147.96,Medium value,Card
+TXN00337,2026-02-11,2026-02,C0046,BR08,Mimosa Mall,Bloemfontein,Free State,P025,Body Lotion 400ml,Personal Care,Unilever SA,2,80.99,89.99,Yes,161.98,Medium value,EFT
+TXN00041,2026-02-12,2026-02,C0098,BR06,Mall of the North,Polokwane,Limpopo,P008,Sunflower Oil 2L,Groceries,Unilever SA,4,79.99,79.99,No,319.96,Medium value,EFT
+TXN00455,2026-02-12,2026-02,C0014,BR04,Gateway,Durban,KwaZulu-Natal,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,71.99,79.99,Yes,71.99,Low value,Card
+TXN00153,2026-02-13,2026-02,C0118,BR03,V&A Waterfront,Cape Town,Western Cape,P013,Cola 2L,Beverages,Unilever SA,1,26.99,26.99,No,26.99,Low value,EFT
+TXN00571,2026-02-13,2026-02,C0028,BR02,Menlyn Park,Pretoria,Gauteng,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,47.99,47.99,No,47.99,Low value,Card
+TXN00155,2026-02-15,2026-02,C0118,BR08,Mimosa Mall,Bloemfontein,Free State,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,79.99,79.99,No,79.99,Low value,Cash
+TXN00215,2026-02-15,2026-02,C0010,BR01,Sandton City,Johannesburg,Gauteng,P016,Boerewors 1kg,Meat,Unilever SA,6,109.99,109.99,No,659.94,High value,Cash
+TXN00292,2026-02-15,2026-02,C0125,BR05,Boardwalk,Gqeberha,Eastern Cape,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,34.99,34.99,No,34.99,Low value,Cash
+TXN00410,2026-02-15,2026-02,GUEST,BR05,Boardwalk,Gqeberha,Eastern Cape,P005,Plain Yoghurt 1kg,Dairy,Clover,1,42.5,42.5,No,42.5,Low value,EFT
+TXN00053,2026-02-16,2026-02,C0144,BR06,Mall of the North,Polokwane,Limpopo,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,5,69.99,69.99,No,349.95,Medium value,EFT
+TXN00327,2026-02-16,2026-02,C0176,BR05,Boardwalk,Gqeberha,Eastern Cape,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,79.99,79.99,No,79.99,Low value,Cash
+TXN00507,2026-02-16,2026-02,C0163,BR06,Mall of the North,Polokwane,Limpopo,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,1,69.99,69.99,No,69.99,Low value,Cash
+TXN00526,2026-02-16,2026-02,GUEST,BR08,Mimosa Mall,Bloemfontein,Free State,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,1,109.99,109.99,No,109.99,Medium value,Card
+TXN00344,2026-02-17,2026-02,C0119,BR03,V&A Waterfront,Cape Town,Western Cape,P010,Rooibos Tea 80s,Beverages,Tiger Brands,1,40.49,44.99,Yes,40.49,Low value,SnapScan
+TXN00407,2026-02-17,2026-02,C0105,BR07,Riverside Mall,Mbombela,Mpumalanga,P022,Toilet Paper 18s,Household,Pioneer Foods,1,129.99,129.99,No,129.99,Medium value,SnapScan
+TXN00462,2026-02-17,2026-02,C0142,BR02,Menlyn Park,Pretoria,Gauteng,P010,Rooibos Tea 80s,Beverages,Tiger Brands,3,44.99,44.99,No,134.97,Medium value,Cash
+TXN00512,2026-02-17,2026-02,C0076,BR02,Menlyn Park,Pretoria,Gauteng,P016,Boerewors 1kg,Meat,Unilever SA,3,104.49,109.99,Yes,313.47,Medium value,EFT
+TXN00476,2026-02-18,2026-02,C0130,BR06,Mall of the North,Polokwane,Limpopo,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,EFT
+TXN00151,2026-02-19,2026-02,C0102,BR08,Mimosa Mall,Bloemfontein,Free State,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,6,34.99,34.99,No,209.94,Medium value,Card
+TXN00478,2026-02-19,2026-02,C0077,BR03,V&A Waterfront,Cape Town,Western Cape,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,6,62.99,69.99,Yes,377.94,Medium value,SnapScan
+TXN00024,2026-02-20,2026-02,C0097,BR03,V&A Waterfront,Cape Town,Western Cape,P010,Rooibos Tea 80s,Beverages,Tiger Brands,3,44.99,44.99,No,134.97,Medium value,Cash
+TXN00064,2026-02-20,2026-02,C0153,BR08,Mimosa Mall,Bloemfontein,Free State,P015,Beef Mince 1kg,Meat,Unilever SA,2,119.99,119.99,No,239.98,Medium value,SnapScan
+TXN00056,2026-02-22,2026-02,GUEST,BR02,Menlyn Park,Pretoria,Gauteng,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,6,109.99,109.99,No,659.94,High value,Card
+TXN00127,2026-02-22,2026-02,C0055,BR04,Gateway,Durban,KwaZulu-Natal,P010,Rooibos Tea 80s,Beverages,Tiger Brands,6,44.99,44.99,No,269.94,Medium value,SnapScan
+TXN00202,2026-02-22,2026-02,C0121,BR01,Sandton City,Johannesburg,Gauteng,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,Card
+TXN00398,2026-02-22,2026-02,C0116,BR03,V&A Waterfront,Cape Town,Western Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,2,89.99,89.99,No,179.98,Medium value,SnapScan
+TXN00416,2026-02-22,2026-02,C0166,BR04,Gateway,Durban,KwaZulu-Natal,P017,Bananas 1kg,Fresh Produce,Clover,4,24.99,24.99,No,99.96,Low value,Card
+TXN00075,2026-02-23,2026-02,C0161,BR05,Boardwalk,Gqeberha,Eastern Cape,P021,Dishwashing Liquid 750ml,Household,Clover,4,32.99,32.99,No,131.96,Medium value,EFT
+TXN00106,2026-02-23,2026-02,C0147,BR08,Mimosa Mall,Bloemfontein,Free State,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,3,142.49,149.99,Yes,427.47,Medium value,SnapScan
+TXN00165,2026-02-23,2026-02,C0170,BR03,V&A Waterfront,Cape Town,Western Cape,P001,White Bread 700g,Bakery,Tiger Brands,1,18.99,18.99,No,18.99,Low value,Cash
+TXN00198,2026-02-23,2026-02,C0172,BR07,Riverside Mall,Mbombela,Mpumalanga,P004,Cheddar Cheese 900g,Dairy,Clover,1,129.99,129.99,No,129.99,Medium value,Card
+TXN00304,2026-02-23,2026-02,C0087,BR07,Riverside Mall,Mbombela,Mpumalanga,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,5,37.99,39.99,Yes,189.95,Medium value,SnapScan
+TXN00539,2026-02-23,2026-02,C0071,BR06,Mall of the North,Polokwane,Limpopo,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,43.19,47.99,Yes,43.19,Low value,Cash
+TXN00352,2026-02-24,2026-02,C0133,BR03,V&A Waterfront,Cape Town,Western Cape,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,2,54.99,54.99,No,109.98,Medium value,Card
+TXN00088,2026-02-25,2026-02,C0141,BR03,V&A Waterfront,Cape Town,Western Cape,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,4,34.99,34.99,No,139.96,Medium value,Card
+TXN00338,2026-02-25,2026-02,C0158,BR08,Mimosa Mall,Bloemfontein,Free State,P022,Toilet Paper 18s,Household,Pioneer Foods,2,123.49,129.99,Yes,246.98,Medium value,Unknown
+TXN00440,2026-02-25,2026-02,C0086,BR02,Menlyn Park,Pretoria,Gauteng,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,4,47.99,47.99,No,191.96,Medium value,EFT
+TXN00591,2026-02-26,2026-02,C0056,BR04,Gateway,Durban,KwaZulu-Natal,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,2,34.99,34.99,No,69.98,Low value,SnapScan
+TXN00570,2026-02-27,2026-02,C0164,BR08,Mimosa Mall,Bloemfontein,Free State,P003,Full Cream Milk 2L,Dairy,Unilever SA,1,36.99,36.99,No,36.99,Low value,EFT
+TXN00072,2026-02-28,2026-02,C0117,BR03,V&A Waterfront,Cape Town,Western Cape,P021,Dishwashing Liquid 750ml,Household,Clover,6,32.99,32.99,No,197.94,Medium value,Cash
+TXN00339,2026-02-28,2026-02,C0120,BR08,Mimosa Mall,Bloemfontein,Free State,P016,Boerewors 1kg,Meat,Unilever SA,1,109.99,109.99,No,109.99,Medium value,SnapScan
+TXN00406,2026-02-28,2026-02,C0041,BR05,Boardwalk,Gqeberha,Eastern Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,37.99,39.99,Yes,37.99,Low value,Cash
+TXN00468,2026-02-28,2026-02,C0131,BR08,Mimosa Mall,Bloemfontein,Free State,P020,Laundry Powder 2kg,Household,Clover,3,89.99,89.99,No,269.97,Medium value,EFT
+TXN00117,2026-03-02,2026-03,C0049,BR08,Mimosa Mall,Bloemfontein,Free State,P001,White Bread 700g,Bakery,Tiger Brands,1,18.04,18.99,Yes,18.04,Low value,SnapScan
+TXN00356,2026-03-02,2026-03,C0177,BR07,Riverside Mall,Mbombela,Mpumalanga,P022,Toilet Paper 18s,Household,Pioneer Foods,4,123.49,129.99,Yes,493.96,Medium value,SnapScan
+TXN00467,2026-03-02,2026-03,C0128,BR02,Menlyn Park,Pretoria,Gauteng,P005,Plain Yoghurt 1kg,Dairy,Clover,1,42.5,42.5,No,42.5,Low value,EFT
+TXN00531,2026-03-03,2026-03,C0117,BR02,Menlyn Park,Pretoria,Gauteng,P010,Rooibos Tea 80s,Beverages,Tiger Brands,1,44.99,44.99,No,44.99,Low value,EFT
+TXN00459,2026-03-06,2026-03,C0032,BR03,V&A Waterfront,Cape Town,Western Cape,P017,Bananas 1kg,Fresh Produce,Clover,6,24.99,24.99,No,149.94,Medium value,Cash
+TXN00501,2026-03-06,2026-03,C0082,BR04,Gateway,Durban,KwaZulu-Natal,P004,Cheddar Cheese 900g,Dairy,Clover,1,129.99,129.99,No,129.99,Medium value,SnapScan
+TXN00349,2026-03-07,2026-03,C0067,BR03,V&A Waterfront,Cape Town,Western Cape,P012,Orange Juice 2L,Beverages,Local Farms Co-op,4,39.99,39.99,No,159.96,Medium value,EFT
+TXN00362,2026-03-07,2026-03,C0079,BR01,Sandton City,Johannesburg,Gauteng,P005,Plain Yoghurt 1kg,Dairy,Clover,1,40.38,42.5,Yes,40.38,Low value,EFT
+TXN00369,2026-03-07,2026-03,C0081,BR05,Boardwalk,Gqeberha,Eastern Cape,P020,Laundry Powder 2kg,Household,Clover,1,89.99,89.99,No,89.99,Low value,Cash
+TXN00378,2026-03-07,2026-03,C0137,BR08,Mimosa Mall,Bloemfontein,Free State,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,5,149.99,149.99,No,749.95,High value,Card
+TXN00563,2026-03-07,2026-03,C0143,BR02,Menlyn Park,Pretoria,Gauteng,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,5,37.99,39.99,Yes,189.95,Medium value,EFT
+TXN00135,2026-03-08,2026-03,C0015,BR08,Mimosa Mall,Bloemfontein,Free State,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,Cash
+TXN00260,2026-03-09,2026-03,C0013,BR01,Sandton City,Johannesburg,Gauteng,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,4,149.99,149.99,No,599.96,High value,Card
+TXN00550,2026-03-09,2026-03,C0009,BR01,Sandton City,Johannesburg,Gauteng,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,3,34.99,34.99,No,104.97,Medium value,EFT
+TXN00328,2026-03-10,2026-03,C0145,BR04,Gateway,Durban,KwaZulu-Natal,P001,White Bread 700g,Bakery,Tiger Brands,1,18.99,18.99,No,18.99,Low value,Cash
+TXN00430,2026-03-10,2026-03,C0059,BR03,V&A Waterfront,Cape Town,Western Cape,P023,Toothpaste 100ml,Personal Care,Tiger Brands,1,26.99,29.99,Yes,26.99,Low value,Cash
+TXN00454,2026-03-10,2026-03,C0161,BR03,V&A Waterfront,Cape Town,Western Cape,P021,Dishwashing Liquid 750ml,Household,Clover,4,31.34,32.99,Yes,125.36,Medium value,SnapScan
+TXN00212,2026-03-11,2026-03,C0008,BR02,Menlyn Park,Pretoria,Gauteng,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,5,54.99,54.99,No,274.95,Medium value,Cash
+TXN00218,2026-03-12,2026-03,C0112,BR07,Riverside Mall,Mbombela,Mpumalanga,P015,Beef Mince 1kg,Meat,Unilever SA,1,107.99,119.99,Yes,107.99,Medium value,Cash
+TXN00308,2026-03-12,2026-03,C0139,BR04,Gateway,Durban,KwaZulu-Natal,P020,Laundry Powder 2kg,Household,Clover,4,89.99,89.99,No,359.96,Medium value,Cash
+TXN00495,2026-03-12,2026-03,C0105,BR04,Gateway,Durban,KwaZulu-Natal,P011,Instant Coffee 200g,Beverages,Clover,4,99.99,99.99,No,399.96,Medium value,Card
+TXN00556,2026-03-12,2026-03,C0136,BR05,Boardwalk,Gqeberha,Eastern Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,1,89.99,89.99,No,89.99,Low value,EFT
+TXN00044,2026-03-13,2026-03,C0015,BR05,Boardwalk,Gqeberha,Eastern Cape,P001,White Bread 700g,Bakery,Tiger Brands,1,18.99,18.99,No,18.99,Low value,Card
+TXN00100,2026-03-13,2026-03,C0162,BR08,Mimosa Mall,Bloemfontein,Free State,P015,Beef Mince 1kg,Meat,Unilever SA,5,119.99,119.99,No,599.95,High value,Cash
+TXN00409,2026-03-13,2026-03,GUEST,BR08,Mimosa Mall,Bloemfontein,Free State,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,Unknown
+TXN00488,2026-03-13,2026-03,C0122,BR06,Mall of the North,Polokwane,Limpopo,P016,Boerewors 1kg,Meat,Unilever SA,6,109.99,109.99,No,659.94,High value,SnapScan
+TXN00082,2026-03-14,2026-03,C0079,BR07,Riverside Mall,Mbombela,Mpumalanga,P025,Body Lotion 400ml,Personal Care,Unilever SA,3,89.99,89.99,No,269.97,Medium value,Unknown
+TXN00178,2026-03-14,2026-03,C0034,BR03,V&A Waterfront,Cape Town,Western Cape,P001,White Bread 700g,Bakery,Tiger Brands,2,18.99,18.99,No,37.98,Low value,EFT
+TXN00479,2026-03-14,2026-03,C0039,BR05,Boardwalk,Gqeberha,Eastern Cape,P008,Sunflower Oil 2L,Groceries,Unilever SA,3,79.99,79.99,No,239.97,Medium value,SnapScan
+TXN00309,2026-03-15,2026-03,C0090,BR03,V&A Waterfront,Cape Town,Western Cape,P016,Boerewors 1kg,Meat,Unilever SA,1,98.99,109.99,Yes,98.99,Low value,Card
+TXN00116,2026-03-16,2026-03,C0064,BR02,Menlyn Park,Pretoria,Gauteng,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,5,47.99,47.99,No,239.95,Medium value,Card
+TXN00142,2026-03-16,2026-03,C0173,BR07,Riverside Mall,Mbombela,Mpumalanga,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,79.99,79.99,No,79.99,Low value,Card
+TXN00205,2026-03-16,2026-03,C0059,BR03,V&A Waterfront,Cape Town,Western Cape,P015,Beef Mince 1kg,Meat,Unilever SA,2,119.99,119.99,No,239.98,Medium value,Card
+TXN00256,2026-03-16,2026-03,C0168,BR04,Gateway,Durban,KwaZulu-Natal,P017,Bananas 1kg,Fresh Produce,Clover,1,22.49,24.99,Yes,22.49,Low value,Cash
+TXN00481,2026-03-17,2026-03,C0089,BR03,V&A Waterfront,Cape Town,Western Cape,P020,Laundry Powder 2kg,Household,Clover,2,80.99,89.99,Yes,161.98,Medium value,EFT
+TXN00580,2026-03-17,2026-03,C0012,BR03,V&A Waterfront,Cape Town,Western Cape,P020,Laundry Powder 2kg,Household,Clover,2,85.49,89.99,Yes,170.98,Medium value,Cash
+TXN00257,2026-03-18,2026-03,C0028,BR03,V&A Waterfront,Cape Town,Western Cape,P004,Cheddar Cheese 900g,Dairy,Clover,5,129.99,129.99,No,649.95,High value,SnapScan
+TXN00340,2026-03-18,2026-03,C0152,BR05,Boardwalk,Gqeberha,Eastern Cape,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,69.99,69.99,No,139.98,Medium value,Unknown
+TXN00184,2026-03-19,2026-03,C0140,BR07,Riverside Mall,Mbombela,Mpumalanga,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,5,109.99,109.99,No,549.95,High value,Cash
+TXN00255,2026-03-20,2026-03,C0063,BR01,Sandton City,Johannesburg,Gauteng,P004,Cheddar Cheese 900g,Dairy,Clover,6,129.99,129.99,No,779.94,High value,Card
+TXN00565,2026-03-20,2026-03,C0004,BR05,Boardwalk,Gqeberha,Eastern Cape,P003,Full Cream Milk 2L,Dairy,Unilever SA,1,33.29,36.99,Yes,33.29,Low value,EFT
+TXN00469,2026-03-22,2026-03,C0107,BR03,V&A Waterfront,Cape Town,Western Cape,P016,Boerewors 1kg,Meat,Unilever SA,1,109.99,109.99,No,109.99,Medium value,SnapScan
+TXN00039,2026-03-23,2026-03,C0137,BR07,Riverside Mall,Mbombela,Mpumalanga,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,Card
+TXN00070,2026-03-23,2026-03,C0029,BR06,Mall of the North,Polokwane,Limpopo,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,6,104.49,109.99,Yes,626.94,High value,EFT
+TXN00326,2026-03-23,2026-03,C0027,BR08,Mimosa Mall,Bloemfontein,Free State,P004,Cheddar Cheese 900g,Dairy,Clover,1,129.99,129.99,No,129.99,Medium value,EFT
+TXN00317,2026-03-24,2026-03,C0145,BR04,Gateway,Durban,KwaZulu-Natal,P012,Orange Juice 2L,Beverages,Local Farms Co-op,1,37.99,39.99,Yes,37.99,Low value,Card
+TXN00377,2026-03-24,2026-03,GUEST,BR02,Menlyn Park,Pretoria,Gauteng,P017,Bananas 1kg,Fresh Produce,Clover,2,24.99,24.99,No,49.98,Low value,Cash
+TXN00133,2026-03-26,2026-03,C0040,BR07,Riverside Mall,Mbombela,Mpumalanga,P003,Full Cream Milk 2L,Dairy,Unilever SA,3,36.99,36.99,No,110.97,Medium value,Card
+TXN00019,2026-03-27,2026-03,C0024,BR02,Menlyn Park,Pretoria,Gauteng,P023,Toothpaste 100ml,Personal Care,Tiger Brands,3,29.99,29.99,No,89.97,Low value,SnapScan
+TXN00283,2026-03-27,2026-03,C0053,BR07,Riverside Mall,Mbombela,Mpumalanga,P022,Toilet Paper 18s,Household,Pioneer Foods,1,129.99,129.99,No,129.99,Medium value,SnapScan
+TXN00399,2026-03-28,2026-03,C0077,BR06,Mall of the North,Polokwane,Limpopo,P005,Plain Yoghurt 1kg,Dairy,Clover,5,40.38,42.5,Yes,201.9,Medium value,SnapScan
+TXN00011,2026-03-29,2026-03,C0167,BR07,Riverside Mall,Mbombela,Mpumalanga,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,1,98.99,109.99,Yes,98.99,Low value,SnapScan
+TXN00066,2026-03-29,2026-03,C0142,BR07,Riverside Mall,Mbombela,Mpumalanga,P021,Dishwashing Liquid 750ml,Household,Clover,2,32.99,32.99,No,65.98,Low value,Cash
+TXN00173,2026-03-29,2026-03,C0130,BR06,Mall of the North,Polokwane,Limpopo,P021,Dishwashing Liquid 750ml,Household,Clover,2,29.69,32.99,Yes,59.38,Low value,SnapScan
+TXN00282,2026-03-29,2026-03,C0107,BR01,Sandton City,Johannesburg,Gauteng,P016,Boerewors 1kg,Meat,Unilever SA,1,98.99,109.99,Yes,98.99,Low value,Cash
+TXN00068,2026-03-30,2026-03,C0175,BR03,V&A Waterfront,Cape Town,Western Cape,P011,Instant Coffee 200g,Beverages,Clover,1,99.99,99.99,No,99.99,Low value,EFT
+TXN00036,2026-03-31,2026-03,C0172,BR08,Mimosa Mall,Bloemfontein,Free State,P001,White Bread 700g,Bakery,Tiger Brands,2,18.99,18.99,No,37.98,Low value,EFT
+TXN00111,2026-03-31,2026-03,GUEST,BR01,Sandton City,Johannesburg,Gauteng,P025,Body Lotion 400ml,Personal Care,Unilever SA,1,89.99,89.99,No,89.99,Low value,SnapScan
+TXN00136,2026-04-01,2026-04,C0081,BR04,Gateway,Durban,KwaZulu-Natal,P011,Instant Coffee 200g,Beverages,Clover,1,99.99,99.99,No,99.99,Low value,Cash
+TXN00322,2026-04-01,2026-04,C0028,BR04,Gateway,Durban,KwaZulu-Natal,P012,Orange Juice 2L,Beverages,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,Cash
+TXN00598,2026-04-01,2026-04,C0032,BR08,Mimosa Mall,Bloemfontein,Free State,P021,Dishwashing Liquid 750ml,Household,Clover,1,31.34,32.99,Yes,31.34,Low value,SnapScan
+TXN00226,2026-04-02,2026-04,C0170,BR03,V&A Waterfront,Cape Town,Western Cape,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,1,66.49,69.99,Yes,66.49,Low value,Cash
+TXN00402,2026-04-02,2026-04,C0054,BR05,Boardwalk,Gqeberha,Eastern Cape,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,1,149.99,149.99,No,149.99,Medium value,Card
+TXN00286,2026-04-03,2026-04,C0123,BR05,Boardwalk,Gqeberha,Eastern Cape,P017,Bananas 1kg,Fresh Produce,Clover,3,22.49,24.99,Yes,67.47,Low value,Cash
+TXN00368,2026-04-03,2026-04,C0031,BR06,Mall of the North,Polokwane,Limpopo,P005,Plain Yoghurt 1kg,Dairy,Clover,5,42.5,42.5,No,212.5,Medium value,Card
+TXN00594,2026-04-03,2026-04,C0176,BR04,Gateway,Durban,KwaZulu-Natal,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,34.99,34.99,No,34.99,Low value,EFT
+TXN00196,2026-04-04,2026-04,C0007,BR06,Mall of the North,Polokwane,Limpopo,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,3,142.49,149.99,Yes,427.47,Medium value,Card
+TXN00145,2026-04-06,2026-04,C0149,BR04,Gateway,Durban,KwaZulu-Natal,P002,Brown Bread 700g,Bakery,Unilever SA,5,15.74,17.49,Yes,78.7,Low value,Cash
+TXN00345,2026-04-06,2026-04,C0087,BR07,Riverside Mall,Mbombela,Mpumalanga,P012,Orange Juice 2L,Beverages,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,Cash
+TXN00367,2026-04-08,2026-04,C0065,BR05,Boardwalk,Gqeberha,Eastern Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,1,89.99,89.99,No,89.99,Low value,Card
+TXN00084,2026-04-09,2026-04,C0146,BR07,Riverside Mall,Mbombela,Mpumalanga,P013,Cola 2L,Beverages,Unilever SA,5,25.64,26.99,Yes,128.2,Medium value,Cash
+TXN00576,2026-04-09,2026-04,C0163,BR07,Riverside Mall,Mbombela,Mpumalanga,P010,Rooibos Tea 80s,Beverages,Tiger Brands,5,40.49,44.99,Yes,202.45,Medium value,SnapScan
+TXN00432,2026-04-10,2026-04,C0148,BR08,Mimosa Mall,Bloemfontein,Free State,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,1,149.99,149.99,No,149.99,Medium value,Cash
+TXN00525,2026-04-10,2026-04,C0120,BR03,V&A Waterfront,Cape Town,Western Cape,P010,Rooibos Tea 80s,Beverages,Tiger Brands,4,40.49,44.99,Yes,161.96,Medium value,EFT
+TXN00150,2026-04-12,2026-04,C0062,BR02,Menlyn Park,Pretoria,Gauteng,P001,White Bread 700g,Bakery,Tiger Brands,2,17.09,18.99,Yes,34.18,Low value,EFT
+TXN00520,2026-04-12,2026-04,C0128,BR04,Gateway,Durban,KwaZulu-Natal,P013,Cola 2L,Beverages,Unilever SA,2,26.99,26.99,No,53.98,Low value,Card
+TXN00374,2026-04-13,2026-04,C0026,BR07,Riverside Mall,Mbombela,Mpumalanga,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,1,69.99,69.99,No,69.99,Low value,Card
+TXN00544,2026-04-13,2026-04,C0057,BR02,Menlyn Park,Pretoria,Gauteng,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,5,134.99,149.99,Yes,674.95,High value,Card
+TXN00583,2026-04-13,2026-04,C0061,BR01,Sandton City,Johannesburg,Gauteng,P003,Full Cream Milk 2L,Dairy,Unilever SA,2,35.14,36.99,Yes,70.28,Low value,Card
+TXN00163,2026-04-14,2026-04,C0157,BR05,Boardwalk,Gqeberha,Eastern Cape,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,Cash
+TXN00438,2026-04-14,2026-04,C0024,BR02,Menlyn Park,Pretoria,Gauteng,P010,Rooibos Tea 80s,Beverages,Tiger Brands,2,44.99,44.99,No,89.98,Low value,SnapScan
+TXN00413,2026-04-16,2026-04,C0068,BR04,Gateway,Durban,KwaZulu-Natal,P003,Full Cream Milk 2L,Dairy,Unilever SA,2,36.99,36.99,No,73.98,Low value,Card
+TXN00192,2026-04-17,2026-04,C0091,BR01,Sandton City,Johannesburg,Gauteng,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,6,109.99,109.99,No,659.94,High value,SnapScan
+TXN00238,2026-04-19,2026-04,C0054,BR04,Gateway,Durban,KwaZulu-Natal,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,4,149.99,149.99,No,599.96,High value,SnapScan
+TXN00353,2026-04-19,2026-04,C0022,BR04,Gateway,Durban,KwaZulu-Natal,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,1,54.99,54.99,No,54.99,Low value,Card
+TXN00484,2026-04-19,2026-04,C0049,BR04,Gateway,Durban,KwaZulu-Natal,P016,Boerewors 1kg,Meat,Unilever SA,1,98.99,109.99,Yes,98.99,Low value,Unknown
+TXN00025,2026-04-20,2026-04,C0142,BR03,V&A Waterfront,Cape Town,Western Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,6,39.99,39.99,No,239.94,Medium value,EFT
+TXN00547,2026-04-20,2026-04,C0161,BR01,Sandton City,Johannesburg,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,69.99,69.99,No,139.98,Medium value,Cash
+TXN00346,2026-04-21,2026-04,C0127,BR02,Menlyn Park,Pretoria,Gauteng,P001,White Bread 700g,Bakery,Tiger Brands,4,18.99,18.99,No,75.96,Low value,EFT
+TXN00392,2026-04-21,2026-04,C0039,BR05,Boardwalk,Gqeberha,Eastern Cape,P001,White Bread 700g,Bakery,Tiger Brands,2,18.99,18.99,No,37.98,Low value,Unknown
+TXN00026,2026-04-22,2026-04,GUEST,BR06,Mall of the North,Polokwane,Limpopo,P023,Toothpaste 100ml,Personal Care,Tiger Brands,4,29.99,29.99,No,119.96,Medium value,EFT
+TXN00087,2026-04-22,2026-04,C0033,BR04,Gateway,Durban,KwaZulu-Natal,P013,Cola 2L,Beverages,Unilever SA,2,26.99,26.99,No,53.98,Low value,SnapScan
+TXN00291,2026-04-22,2026-04,C0070,BR08,Mimosa Mall,Bloemfontein,Free State,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,3,62.99,69.99,Yes,188.97,Medium value,SnapScan
+TXN00582,2026-04-22,2026-04,C0030,BR05,Boardwalk,Gqeberha,Eastern Cape,P012,Orange Juice 2L,Beverages,Local Farms Co-op,5,37.99,39.99,Yes,189.95,Medium value,Cash
+TXN00007,2026-04-23,2026-04,C0009,BR04,Gateway,Durban,KwaZulu-Natal,P002,Brown Bread 700g,Bakery,Unilever SA,1,17.49,17.49,No,17.49,Low value,Cash
+TXN00274,2026-04-24,2026-04,C0086,BR02,Menlyn Park,Pretoria,Gauteng,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,5,142.49,149.99,Yes,712.45,High value,EFT
+TXN00247,2026-04-25,2026-04,C0058,BR06,Mall of the North,Polokwane,Limpopo,P021,Dishwashing Liquid 750ml,Household,Clover,2,29.69,32.99,Yes,59.38,Low value,Card
+TXN00207,2026-04-27,2026-04,C0103,BR04,Gateway,Durban,KwaZulu-Natal,P020,Laundry Powder 2kg,Household,Clover,1,89.99,89.99,No,89.99,Low value,EFT
+TXN00366,2026-04-27,2026-04,C0070,BR06,Mall of the North,Polokwane,Limpopo,P012,Orange Juice 2L,Beverages,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,EFT
+TXN00408,2026-04-27,2026-04,C0177,BR08,Mimosa Mall,Bloemfontein,Free State,P013,Cola 2L,Beverages,Unilever SA,1,24.29,26.99,Yes,24.29,Low value,SnapScan
+TXN00085,2026-04-28,2026-04,C0022,BR01,Sandton City,Johannesburg,Gauteng,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,31.49,34.99,Yes,31.49,Low value,SnapScan
+TXN00266,2026-04-28,2026-04,C0041,BR07,Riverside Mall,Mbombela,Mpumalanga,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,3,47.99,47.99,No,143.97,Medium value,SnapScan
+TXN00230,2026-04-29,2026-04,C0179,BR08,Mimosa Mall,Bloemfontein,Free State,P004,Cheddar Cheese 900g,Dairy,Clover,2,129.99,129.99,No,259.98,Medium value,EFT
+TXN00365,2026-04-30,2026-04,C0091,BR08,Mimosa Mall,Bloemfontein,Free State,P020,Laundry Powder 2kg,Household,Clover,3,89.99,89.99,No,269.97,Medium value,SnapScan
+TXN00439,2026-04-30,2026-04,C0090,BR02,Menlyn Park,Pretoria,Gauteng,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,34.99,34.99,No,34.99,Low value,SnapScan
+TXN00361,2026-05-01,2026-05,C0178,BR06,Mall of the North,Polokwane,Limpopo,P020,Laundry Powder 2kg,Household,Clover,1,89.99,89.99,No,89.99,Low value,Card
+TXN00134,2026-05-02,2026-05,C0076,BR04,Gateway,Durban,KwaZulu-Natal,P016,Boerewors 1kg,Meat,Unilever SA,5,104.49,109.99,Yes,522.45,High value,Card
+TXN00303,2026-05-02,2026-05,C0117,BR03,V&A Waterfront,Cape Town,Western Cape,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,2,33.24,34.99,Yes,66.48,Low value,EFT
+TXN00465,2026-05-03,2026-05,C0030,BR08,Mimosa Mall,Bloemfontein,Free State,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,4,45.59,47.99,Yes,182.36,Medium value,SnapScan
+TXN00249,2026-05-05,2026-05,C0012,BR05,Boardwalk,Gqeberha,Eastern Cape,P001,White Bread 700g,Bakery,Tiger Brands,2,17.09,18.99,Yes,34.18,Low value,Card
+TXN00463,2026-05-05,2026-05,C0142,BR05,Boardwalk,Gqeberha,Eastern Cape,P011,Instant Coffee 200g,Beverages,Clover,3,99.99,99.99,No,299.97,Medium value,SnapScan
+TXN00504,2026-05-05,2026-05,C0061,BR06,Mall of the North,Polokwane,Limpopo,P023,Toothpaste 100ml,Personal Care,Tiger Brands,6,29.99,29.99,No,179.94,Medium value,EFT
+TXN00267,2026-05-06,2026-05,C0116,BR08,Mimosa Mall,Bloemfontein,Free State,P002,Brown Bread 700g,Bakery,Unilever SA,4,17.49,17.49,No,69.96,Low value,EFT
+TXN00334,2026-05-06,2026-05,C0111,BR02,Menlyn Park,Pretoria,Gauteng,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,6,98.99,109.99,Yes,593.94,High value,EFT
+TXN00573,2026-05-06,2026-05,C0159,BR04,Gateway,Durban,KwaZulu-Natal,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,1,149.99,149.99,No,149.99,Medium value,EFT
+TXN00058,2026-05-07,2026-05,C0024,BR07,Riverside Mall,Mbombela,Mpumalanga,P005,Plain Yoghurt 1kg,Dairy,Clover,1,40.38,42.5,Yes,40.38,Low value,Cash
+TXN00079,2026-05-07,2026-05,C0154,BR08,Mimosa Mall,Bloemfontein,Free State,P008,Sunflower Oil 2L,Groceries,Unilever SA,2,79.99,79.99,No,159.98,Medium value,EFT
+TXN00390,2026-05-07,2026-05,C0103,BR01,Sandton City,Johannesburg,Gauteng,P025,Body Lotion 400ml,Personal Care,Unilever SA,6,89.99,89.99,No,539.94,High value,SnapScan
+TXN00130,2026-05-08,2026-05,C0100,BR06,Mall of the North,Polokwane,Limpopo,P015,Beef Mince 1kg,Meat,Unilever SA,2,119.99,119.99,No,239.98,Medium value,EFT
+TXN00237,2026-05-08,2026-05,C0078,BR01,Sandton City,Johannesburg,Gauteng,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,5,39.99,39.99,No,199.95,Medium value,EFT
+TXN00343,2026-05-08,2026-05,C0116,BR03,V&A Waterfront,Cape Town,Western Cape,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,3,43.19,47.99,Yes,129.57,Medium value,Card
+TXN00315,2026-05-09,2026-05,C0062,BR03,V&A Waterfront,Cape Town,Western Cape,P011,Instant Coffee 200g,Beverages,Clover,6,89.99,99.99,Yes,539.94,High value,Card
+TXN00351,2026-05-09,2026-05,C0143,BR06,Mall of the North,Polokwane,Limpopo,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,5,149.99,149.99,No,749.95,High value,Cash
+TXN00436,2026-05-09,2026-05,GUEST,BR07,Riverside Mall,Mbombela,Mpumalanga,P013,Cola 2L,Beverages,Unilever SA,1,26.99,26.99,No,26.99,Low value,SnapScan
+TXN00536,2026-05-09,2026-05,C0148,BR02,Menlyn Park,Pretoria,Gauteng,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,2,54.99,54.99,No,109.98,Medium value,EFT
+TXN00427,2026-05-10,2026-05,C0111,BR01,Sandton City,Johannesburg,Gauteng,P016,Boerewors 1kg,Meat,Unilever SA,4,104.49,109.99,Yes,417.96,Medium value,EFT
+TXN00162,2026-05-11,2026-05,C0140,BR05,Boardwalk,Gqeberha,Eastern Cape,P023,Toothpaste 100ml,Personal Care,Tiger Brands,2,29.99,29.99,No,59.98,Low value,EFT
+TXN00457,2026-05-11,2026-05,GUEST,BR07,Riverside Mall,Mbombela,Mpumalanga,P025,Body Lotion 400ml,Personal Care,Unilever SA,4,89.99,89.99,No,359.96,Medium value,SnapScan
+TXN00596,2026-05-11,2026-05,C0016,BR01,Sandton City,Johannesburg,Gauteng,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,2,49.49,54.99,Yes,98.98,Low value,Unknown
+TXN00086,2026-05-12,2026-05,C0018,BR04,Gateway,Durban,KwaZulu-Natal,P012,Orange Juice 2L,Beverages,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,Card
+TXN00211,2026-05-12,2026-05,C0174,BR05,Boardwalk,Gqeberha,Eastern Cape,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,1,134.99,149.99,Yes,134.99,Medium value,EFT
+TXN00246,2026-05-12,2026-05,C0173,BR01,Sandton City,Johannesburg,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,6,69.99,69.99,No,419.94,Medium value,EFT
+TXN00284,2026-05-12,2026-05,C0100,BR06,Mall of the North,Polokwane,Limpopo,P004,Cheddar Cheese 900g,Dairy,Clover,1,116.99,129.99,Yes,116.99,Medium value,Cash
+TXN00009,2026-05-13,2026-05,C0060,BR01,Sandton City,Johannesburg,Gauteng,P005,Plain Yoghurt 1kg,Dairy,Clover,1,40.38,42.5,Yes,40.38,Low value,Cash
+TXN00038,2026-05-15,2026-05,C0156,BR05,Boardwalk,Gqeberha,Eastern Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,5,39.99,39.99,No,199.95,Medium value,Card
+TXN00182,2026-05-15,2026-05,C0029,BR05,Boardwalk,Gqeberha,Eastern Cape,P001,White Bread 700g,Bakery,Tiger Brands,2,18.04,18.99,Yes,36.08,Low value,Cash
+TXN00515,2026-05-15,2026-05,C0136,BR07,Riverside Mall,Mbombela,Mpumalanga,P021,Dishwashing Liquid 750ml,Household,Clover,5,29.69,32.99,Yes,148.45,Medium value,SnapScan
+TXN00004,2026-05-16,2026-05,C0036,BR07,Riverside Mall,Mbombela,Mpumalanga,P023,Toothpaste 100ml,Personal Care,Tiger Brands,2,26.99,29.99,Yes,53.98,Low value,Cash
+TXN00232,2026-05-16,2026-05,C0050,BR03,V&A Waterfront,Cape Town,Western Cape,P015,Beef Mince 1kg,Meat,Unilever SA,6,119.99,119.99,No,719.94,High value,SnapScan
+TXN00388,2026-05-16,2026-05,C0065,BR02,Menlyn Park,Pretoria,Gauteng,P004,Cheddar Cheese 900g,Dairy,Clover,1,129.99,129.99,No,129.99,Medium value,SnapScan
+TXN00314,2026-05-17,2026-05,C0160,BR02,Menlyn Park,Pretoria,Gauteng,P025,Body Lotion 400ml,Personal Care,Unilever SA,1,89.99,89.99,No,89.99,Low value,Card
+TXN00521,2026-05-17,2026-05,C0060,BR02,Menlyn Park,Pretoria,Gauteng,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,SnapScan
+TXN00566,2026-05-18,2026-05,C0138,BR06,Mall of the North,Polokwane,Limpopo,P003,Full Cream Milk 2L,Dairy,Unilever SA,1,33.29,36.99,Yes,33.29,Low value,Cash
+TXN00029,2026-05-19,2026-05,C0170,BR07,Riverside Mall,Mbombela,Mpumalanga,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,3,34.99,34.99,No,104.97,Medium value,Card
+TXN00074,2026-05-19,2026-05,C0130,BR01,Sandton City,Johannesburg,Gauteng,P003,Full Cream Milk 2L,Dairy,Unilever SA,1,36.99,36.99,No,36.99,Low value,Cash
+TXN00221,2026-05-19,2026-05,C0112,BR01,Sandton City,Johannesburg,Gauteng,P025,Body Lotion 400ml,Personal Care,Unilever SA,2,80.99,89.99,Yes,161.98,Medium value,Unknown
+TXN00262,2026-05-19,2026-05,C0035,BR07,Riverside Mall,Mbombela,Mpumalanga,P005,Plain Yoghurt 1kg,Dairy,Clover,2,42.5,42.5,No,85.0,Low value,SnapScan
+TXN00310,2026-05-21,2026-05,C0167,BR04,Gateway,Durban,KwaZulu-Natal,P015,Beef Mince 1kg,Meat,Unilever SA,3,119.99,119.99,No,359.97,Medium value,Cash
+TXN00005,2026-05-22,2026-05,C0174,BR06,Mall of the North,Polokwane,Limpopo,P013,Cola 2L,Beverages,Unilever SA,4,26.99,26.99,No,107.96,Medium value,Cash
+TXN00294,2026-05-22,2026-05,GUEST,BR02,Menlyn Park,Pretoria,Gauteng,P012,Orange Juice 2L,Beverages,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,SnapScan
+TXN00375,2026-05-22,2026-05,C0076,BR08,Mimosa Mall,Bloemfontein,Free State,P012,Orange Juice 2L,Beverages,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,Card
+TXN00516,2026-05-22,2026-05,C0145,BR07,Riverside Mall,Mbombela,Mpumalanga,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,2,149.99,149.99,No,299.98,Medium value,Unknown
+TXN00065,2026-05-23,2026-05,C0136,BR06,Mall of the North,Polokwane,Limpopo,P016,Boerewors 1kg,Meat,Unilever SA,1,98.99,109.99,Yes,98.99,Low value,EFT
+TXN00015,2026-05-24,2026-05,C0179,BR05,Boardwalk,Gqeberha,Eastern Cape,P022,Toilet Paper 18s,Household,Pioneer Foods,3,129.99,129.99,No,389.97,Medium value,SnapScan
+TXN00423,2026-05-25,2026-05,C0180,BR06,Mall of the North,Polokwane,Limpopo,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,3,34.99,34.99,No,104.97,Medium value,SnapScan
+TXN00107,2026-05-26,2026-05,C0063,BR01,Sandton City,Johannesburg,Gauteng,P004,Cheddar Cheese 900g,Dairy,Clover,4,129.99,129.99,No,519.96,High value,SnapScan
+TXN00169,2026-05-26,2026-05,C0070,BR05,Boardwalk,Gqeberha,Eastern Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,4,80.99,89.99,Yes,323.96,Medium value,EFT
+TXN00161,2026-05-27,2026-05,C0041,BR03,V&A Waterfront,Cape Town,Western Cape,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,2,134.99,149.99,Yes,269.98,Medium value,SnapScan
+TXN00214,2026-05-27,2026-05,C0149,BR04,Gateway,Durban,KwaZulu-Natal,P002,Brown Bread 700g,Bakery,Unilever SA,1,17.49,17.49,No,17.49,Low value,EFT
+TXN00381,2026-05-27,2026-05,C0179,BR06,Mall of the North,Polokwane,Limpopo,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,3,47.99,47.99,No,143.97,Medium value,Card
+TXN00548,2026-05-27,2026-05,C0161,BR01,Sandton City,Johannesburg,Gauteng,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,2,34.99,34.99,No,69.98,Low value,Cash
+TXN00175,2026-05-29,2026-05,C0024,BR03,V&A Waterfront,Cape Town,Western Cape,P022,Toilet Paper 18s,Household,Pioneer Foods,6,123.49,129.99,Yes,740.94,High value,SnapScan
+TXN00428,2026-05-29,2026-05,C0155,BR02,Menlyn Park,Pretoria,Gauteng,P012,Orange Juice 2L,Beverages,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,EFT
+TXN00446,2026-05-30,2026-05,C0117,BR05,Boardwalk,Gqeberha,Eastern Cape,P011,Instant Coffee 200g,Beverages,Clover,3,99.99,99.99,No,299.97,Medium value,Cash
+TXN00062,2026-06-01,2026-06,C0153,BR05,Boardwalk,Gqeberha,Eastern Cape,P001,White Bread 700g,Bakery,Tiger Brands,5,18.99,18.99,No,94.95,Low value,Cash
+TXN00191,2026-06-01,2026-06,C0171,BR01,Sandton City,Johannesburg,Gauteng,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,1,54.99,54.99,No,54.99,Low value,Cash
+TXN00517,2026-06-01,2026-06,C0044,BR08,Mimosa Mall,Bloemfontein,Free State,P003,Full Cream Milk 2L,Dairy,Unilever SA,2,33.29,36.99,Yes,66.58,Low value,Card
+TXN00023,2026-06-02,2026-06,C0138,BR04,Gateway,Durban,KwaZulu-Natal,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,Cash
+TXN00020,2026-06-03,2026-06,C0025,BR06,Mall of the North,Polokwane,Limpopo,P020,Laundry Powder 2kg,Household,Clover,2,85.49,89.99,Yes,170.98,Medium value,EFT
+TXN00333,2026-06-03,2026-06,C0126,BR03,V&A Waterfront,Cape Town,Western Cape,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,2,134.99,149.99,Yes,269.98,Medium value,Cash
+TXN00419,2026-06-04,2026-06,C0043,BR01,Sandton City,Johannesburg,Gauteng,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,EFT
+TXN00420,2026-06-05,2026-06,C0153,BR04,Gateway,Durban,KwaZulu-Natal,P012,Orange Juice 2L,Beverages,Local Farms Co-op,4,37.99,39.99,Yes,151.96,Medium value,EFT
+TXN00568,2026-06-05,2026-06,C0173,BR07,Riverside Mall,Mbombela,Mpumalanga,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,1,54.99,54.99,No,54.99,Low value,EFT
+TXN00112,2026-06-06,2026-06,C0106,BR07,Riverside Mall,Mbombela,Mpumalanga,P023,Toothpaste 100ml,Personal Care,Tiger Brands,2,26.99,29.99,Yes,53.98,Low value,SnapScan
+TXN00243,2026-06-07,2026-06,C0044,BR05,Boardwalk,Gqeberha,Eastern Cape,P003,Full Cream Milk 2L,Dairy,Unilever SA,5,33.29,36.99,Yes,166.45,Medium value,Cash
+TXN00271,2026-06-07,2026-06,C0071,BR04,Gateway,Durban,KwaZulu-Natal,P008,Sunflower Oil 2L,Groceries,Unilever SA,2,79.99,79.99,No,159.98,Medium value,SnapScan
+TXN00302,2026-06-07,2026-06,C0084,BR06,Mall of the North,Polokwane,Limpopo,P010,Rooibos Tea 80s,Beverages,Tiger Brands,2,44.99,44.99,No,89.98,Low value,Card
+TXN00486,2026-06-07,2026-06,C0060,BR04,Gateway,Durban,KwaZulu-Natal,P020,Laundry Powder 2kg,Household,Clover,2,80.99,89.99,Yes,161.98,Medium value,SnapScan
+TXN00099,2026-06-08,2026-06,C0002,BR05,Boardwalk,Gqeberha,Eastern Cape,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,62.99,69.99,Yes,125.98,Medium value,Cash
+TXN00385,2026-06-08,2026-06,C0121,BR05,Boardwalk,Gqeberha,Eastern Cape,P013,Cola 2L,Beverages,Unilever SA,1,26.99,26.99,No,26.99,Low value,SnapScan
+TXN00394,2026-06-08,2026-06,C0022,BR01,Sandton City,Johannesburg,Gauteng,P023,Toothpaste 100ml,Personal Care,Tiger Brands,4,29.99,29.99,No,119.96,Medium value,Card
+TXN00474,2026-06-08,2026-06,C0018,BR07,Riverside Mall,Mbombela,Mpumalanga,P002,Brown Bread 700g,Bakery,Unilever SA,1,16.62,17.49,Yes,16.62,Low value,EFT
+TXN00168,2026-06-09,2026-06,C0142,BR08,Mimosa Mall,Bloemfontein,Free State,P016,Boerewors 1kg,Meat,Unilever SA,5,98.99,109.99,Yes,494.95,Medium value,Card
+TXN00357,2026-06-09,2026-06,C0166,BR02,Menlyn Park,Pretoria,Gauteng,P004,Cheddar Cheese 900g,Dairy,Clover,2,123.49,129.99,Yes,246.98,Medium value,SnapScan
+TXN00370,2026-06-09,2026-06,C0138,BR08,Mimosa Mall,Bloemfontein,Free State,P021,Dishwashing Liquid 750ml,Household,Clover,1,31.34,32.99,Yes,31.34,Low value,Card
+TXN00600,2026-06-10,2026-06,C0165,BR05,Boardwalk,Gqeberha,Eastern Cape,P005,Plain Yoghurt 1kg,Dairy,Clover,5,42.5,42.5,No,212.5,Medium value,Cash
+TXN00067,2026-06-11,2026-06,C0175,BR07,Riverside Mall,Mbombela,Mpumalanga,P020,Laundry Powder 2kg,Household,Clover,3,80.99,89.99,Yes,242.97,Medium value,Cash
+TXN00091,2026-06-11,2026-06,GUEST,BR02,Menlyn Park,Pretoria,Gauteng,P020,Laundry Powder 2kg,Household,Clover,4,80.99,89.99,Yes,323.96,Medium value,Unknown
+TXN00104,2026-06-11,2026-06,C0072,BR02,Menlyn Park,Pretoria,Gauteng,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,79.99,79.99,No,79.99,Low value,SnapScan
+TXN00269,2026-06-11,2026-06,C0134,BR03,V&A Waterfront,Cape Town,Western Cape,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,34.99,34.99,No,34.99,Low value,SnapScan
+TXN00277,2026-06-11,2026-06,C0060,BR02,Menlyn Park,Pretoria,Gauteng,P017,Bananas 1kg,Fresh Produce,Clover,5,24.99,24.99,No,124.95,Medium value,SnapScan
+TXN00360,2026-06-11,2026-06,C0057,BR08,Mimosa Mall,Bloemfontein,Free State,P013,Cola 2L,Beverages,Unilever SA,5,26.99,26.99,No,134.95,Medium value,SnapScan
+TXN00554,2026-06-11,2026-06,C0052,BR08,Mimosa Mall,Bloemfontein,Free State,P001,White Bread 700g,Bakery,Tiger Brands,2,18.99,18.99,No,37.98,Low value,Card
+TXN00577,2026-06-11,2026-06,C0180,BR06,Mall of the North,Polokwane,Limpopo,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,2,109.99,109.99,No,219.98,Medium value,EFT
+TXN00188,2026-06-12,2026-06,C0094,BR03,V&A Waterfront,Cape Town,Western Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,2,80.99,89.99,Yes,161.98,Medium value,Cash
+TXN00231,2026-06-13,2026-06,C0142,BR06,Mall of the North,Polokwane,Limpopo,P005,Plain Yoghurt 1kg,Dairy,Clover,1,42.5,42.5,No,42.5,Low value,Card
+TXN00331,2026-06-13,2026-06,C0018,BR04,Gateway,Durban,KwaZulu-Natal,P012,Orange Juice 2L,Beverages,Local Farms Co-op,2,37.99,39.99,Yes,75.98,Low value,EFT
+TXN00411,2026-06-13,2026-06,C0073,BR05,Boardwalk,Gqeberha,Eastern Cape,P017,Bananas 1kg,Fresh Produce,Clover,5,22.49,24.99,Yes,112.45,Medium value,SnapScan
+TXN00415,2026-06-14,2026-06,GUEST,BR02,Menlyn Park,Pretoria,Gauteng,P011,Instant Coffee 200g,Beverages,Clover,3,99.99,99.99,No,299.97,Medium value,Card
+TXN00572,2026-06-14,2026-06,C0121,BR02,Menlyn Park,Pretoria,Gauteng,P008,Sunflower Oil 2L,Groceries,Unilever SA,4,79.99,79.99,No,319.96,Medium value,Cash
+TXN00110,2026-06-15,2026-06,C0169,BR04,Gateway,Durban,KwaZulu-Natal,P001,White Bread 700g,Bakery,Tiger Brands,2,18.99,18.99,No,37.98,Low value,SnapScan
+TXN00300,2026-06-15,2026-06,C0047,BR08,Mimosa Mall,Bloemfontein,Free State,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,4,31.49,34.99,Yes,125.96,Medium value,Cash
+TXN00305,2026-06-15,2026-06,C0072,BR07,Riverside Mall,Mbombela,Mpumalanga,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,2,34.99,34.99,No,69.98,Low value,SnapScan
+TXN00332,2026-06-15,2026-06,C0004,BR03,V&A Waterfront,Cape Town,Western Cape,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,1,69.99,69.99,No,69.99,Low value,Unknown
+TXN00030,2026-06-16,2026-06,C0075,BR07,Riverside Mall,Mbombela,Mpumalanga,P005,Plain Yoghurt 1kg,Dairy,Clover,2,42.5,42.5,No,85.0,Low value,Cash
+TXN00139,2026-06-16,2026-06,C0015,BR05,Boardwalk,Gqeberha,Eastern Cape,P005,Plain Yoghurt 1kg,Dairy,Clover,2,42.5,42.5,No,85.0,Low value,Cash
+TXN00494,2026-06-16,2026-06,C0004,BR07,Riverside Mall,Mbombela,Mpumalanga,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,5,149.99,149.99,No,749.95,High value,Card
+TXN00319,2026-06-17,2026-06,C0095,BR07,Riverside Mall,Mbombela,Mpumalanga,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,3,47.99,47.99,No,143.97,Medium value,Card
+TXN00177,2026-06-18,2026-06,C0001,BR04,Gateway,Durban,KwaZulu-Natal,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,5,142.49,149.99,Yes,712.45,High value,EFT
+TXN00235,2026-06-18,2026-06,C0158,BR05,Boardwalk,Gqeberha,Eastern Cape,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,4,149.99,149.99,No,599.96,High value,EFT
+TXN00451,2026-06-19,2026-06,C0106,BR02,Menlyn Park,Pretoria,Gauteng,P016,Boerewors 1kg,Meat,Unilever SA,1,109.99,109.99,No,109.99,Medium value,Cash
+TXN00199,2026-06-20,2026-06,C0069,BR06,Mall of the North,Polokwane,Limpopo,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,2,43.19,47.99,Yes,86.38,Low value,Card
+TXN00592,2026-06-21,2026-06,C0114,BR06,Mall of the North,Polokwane,Limpopo,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,2,98.99,109.99,Yes,197.98,Medium value,Card
+TXN00397,2026-06-22,2026-06,C0134,BR08,Mimosa Mall,Bloemfontein,Free State,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,34.99,34.99,No,34.99,Low value,SnapScan
+TXN00129,2026-06-24,2026-06,C0098,BR05,Boardwalk,Gqeberha,Eastern Cape,P012,Orange Juice 2L,Beverages,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,Cash
+TXN00137,2026-06-24,2026-06,C0013,BR05,Boardwalk,Gqeberha,Eastern Cape,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,3,54.99,54.99,No,164.97,Medium value,SnapScan
+TXN00552,2026-06-24,2026-06,C0076,BR04,Gateway,Durban,KwaZulu-Natal,P012,Orange Juice 2L,Beverages,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,EFT
+TXN00499,2026-06-25,2026-06,GUEST,BR02,Menlyn Park,Pretoria,Gauteng,P004,Cheddar Cheese 900g,Dairy,Clover,6,129.99,129.99,No,779.94,High value,Cash
+TXN00094,2026-06-26,2026-06,C0031,BR08,Mimosa Mall,Bloemfontein,Free State,P003,Full Cream Milk 2L,Dairy,Unilever SA,6,36.99,36.99,No,221.94,Medium value,Card
+TXN00380,2026-06-26,2026-06,C0014,BR01,Sandton City,Johannesburg,Gauteng,P010,Rooibos Tea 80s,Beverages,Tiger Brands,2,44.99,44.99,No,89.98,Low value,EFT
+TXN00529,2026-06-27,2026-06,GUEST,BR01,Sandton City,Johannesburg,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,66.49,69.99,Yes,132.98,Medium value,SnapScan
+TXN00138,2026-06-28,2026-06,C0129,BR03,V&A Waterfront,Cape Town,Western Cape,P017,Bananas 1kg,Fresh Produce,Clover,2,22.49,24.99,Yes,44.98,Low value,Card
+TXN00157,2026-06-28,2026-06,C0130,BR03,V&A Waterfront,Cape Town,Western Cape,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,1,69.99,69.99,No,69.99,Low value,EFT
+TXN00522,2026-06-28,2026-06,C0164,BR04,Gateway,Durban,KwaZulu-Natal,P001,White Bread 700g,Bakery,Tiger Brands,2,17.09,18.99,Yes,34.18,Low value,EFT
+TXN00097,2026-06-29,2026-06,C0151,BR02,Menlyn Park,Pretoria,Gauteng,P002,Brown Bread 700g,Bakery,Unilever SA,1,17.49,17.49,No,17.49,Low value,Card
+TXN00128,2026-06-29,2026-06,C0016,BR07,Riverside Mall,Mbombela,Mpumalanga,P012,Orange Juice 2L,Beverages,Local Farms Co-op,5,39.99,39.99,No,199.95,Medium value,Card
+TXN00363,2026-06-29,2026-06,C0122,BR04,Gateway,Durban,KwaZulu-Natal,P015,Beef Mince 1kg,Meat,Unilever SA,2,119.99,119.99,No,239.98,Medium value,EFT
+TXN00227,2026-06-30,2026-06,C0077,BR06,Mall of the North,Polokwane,Limpopo,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,4,109.99,109.99,No,439.96,Medium value,EFT
+TXN00421,2026-06-30,2026-06,C0113,BR05,Boardwalk,Gqeberha,Eastern Cape,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,47.99,47.99,No,47.99,Low value,Cash
+TXN00167,2026-07-01,2026-07,C0030,BR02,Menlyn Park,Pretoria,Gauteng,P015,Beef Mince 1kg,Meat,Unilever SA,4,119.99,119.99,No,479.96,Medium value,Cash
+TXN00422,2026-07-01,2026-07,C0120,BR04,Gateway,Durban,KwaZulu-Natal,P025,Body Lotion 400ml,Personal Care,Unilever SA,1,89.99,89.99,No,89.99,Low value,EFT
+TXN00147,2026-07-02,2026-07,C0108,BR05,Boardwalk,Gqeberha,Eastern Cape,P017,Bananas 1kg,Fresh Produce,Clover,6,24.99,24.99,No,149.94,Medium value,EFT
+TXN00223,2026-07-02,2026-07,C0094,BR06,Mall of the North,Polokwane,Limpopo,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,79.99,79.99,No,79.99,Low value,SnapScan
+TXN00551,2026-07-03,2026-07,C0034,BR07,Riverside Mall,Mbombela,Mpumalanga,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,34.99,34.99,No,34.99,Low value,Cash
+TXN00166,2026-07-04,2026-07,GUEST,BR04,Gateway,Durban,KwaZulu-Natal,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,35.99,39.99,Yes,35.99,Low value,EFT
+TXN00458,2026-07-04,2026-07,C0179,BR04,Gateway,Durban,KwaZulu-Natal,P020,Laundry Powder 2kg,Household,Clover,5,89.99,89.99,No,449.95,Medium value,SnapScan
+TXN00490,2026-07-04,2026-07,C0127,BR01,Sandton City,Johannesburg,Gauteng,P013,Cola 2L,Beverages,Unilever SA,5,26.99,26.99,No,134.95,Medium value,Cash
+TXN00261,2026-07-07,2026-07,C0032,BR01,Sandton City,Johannesburg,Gauteng,P011,Instant Coffee 200g,Beverages,Clover,1,99.99,99.99,No,99.99,Low value,SnapScan
+TXN00414,2026-07-08,2026-07,C0109,BR04,Gateway,Durban,KwaZulu-Natal,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,37.99,39.99,Yes,37.99,Low value,Cash
+TXN00248,2026-07-10,2026-07,C0038,BR05,Boardwalk,Gqeberha,Eastern Cape,P008,Sunflower Oil 2L,Groceries,Unilever SA,2,79.99,79.99,No,159.98,Medium value,Cash
+TXN00386,2026-07-10,2026-07,C0113,BR04,Gateway,Durban,KwaZulu-Natal,P017,Bananas 1kg,Fresh Produce,Clover,1,24.99,24.99,No,24.99,Low value,EFT
+TXN00123,2026-07-11,2026-07,C0013,BR07,Riverside Mall,Mbombela,Mpumalanga,P003,Full Cream Milk 2L,Dairy,Unilever SA,4,35.14,36.99,Yes,140.56,Medium value,Cash
+TXN00003,2026-07-12,2026-07,C0063,BR01,Sandton City,Johannesburg,Gauteng,P005,Plain Yoghurt 1kg,Dairy,Clover,6,38.25,42.5,Yes,229.5,Medium value,Card
+TXN00046,2026-07-12,2026-07,C0103,BR05,Boardwalk,Gqeberha,Eastern Cape,P008,Sunflower Oil 2L,Groceries,Unilever SA,6,71.99,79.99,Yes,431.94,Medium value,EFT
+TXN00156,2026-07-12,2026-07,C0019,BR03,V&A Waterfront,Cape Town,Western Cape,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,6,109.99,109.99,No,659.94,High value,Card
+TXN00193,2026-07-12,2026-07,C0159,BR08,Mimosa Mall,Bloemfontein,Free State,P023,Toothpaste 100ml,Personal Care,Tiger Brands,6,29.99,29.99,No,179.94,Medium value,Card
+TXN00316,2026-07-12,2026-07,C0122,BR02,Menlyn Park,Pretoria,Gauteng,P002,Brown Bread 700g,Bakery,Unilever SA,1,16.62,17.49,Yes,16.62,Low value,Cash
+TXN00581,2026-07-12,2026-07,C0078,BR06,Mall of the North,Polokwane,Limpopo,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,45.59,47.99,Yes,45.59,Low value,SnapScan
+TXN00109,2026-07-13,2026-07,C0025,BR01,Sandton City,Johannesburg,Gauteng,P004,Cheddar Cheese 900g,Dairy,Clover,4,129.99,129.99,No,519.96,High value,Cash
+TXN00534,2026-07-13,2026-07,C0061,BR05,Boardwalk,Gqeberha,Eastern Cape,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,3,149.99,149.99,No,449.97,Medium value,SnapScan
+TXN00535,2026-07-13,2026-07,C0147,BR07,Riverside Mall,Mbombela,Mpumalanga,P011,Instant Coffee 200g,Beverages,Clover,2,99.99,99.99,No,199.98,Medium value,EFT
+TXN00558,2026-07-14,2026-07,C0124,BR02,Menlyn Park,Pretoria,Gauteng,P015,Beef Mince 1kg,Meat,Unilever SA,4,119.99,119.99,No,479.96,Medium value,EFT
+TXN00001,2026-07-15,2026-07,C0164,BR04,Gateway,Durban,KwaZulu-Natal,P011,Instant Coffee 200g,Beverages,Clover,1,94.99,99.99,Yes,94.99,Low value,Cash
+TXN00083,2026-07-15,2026-07,C0015,BR07,Riverside Mall,Mbombela,Mpumalanga,P016,Boerewors 1kg,Meat,Unilever SA,2,98.99,109.99,Yes,197.98,Medium value,Card
+TXN00549,2026-07-15,2026-07,C0080,BR05,Boardwalk,Gqeberha,Eastern Cape,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,5,43.19,47.99,Yes,215.95,Medium value,SnapScan
+TXN00347,2026-07-16,2026-07,C0047,BR01,Sandton City,Johannesburg,Gauteng,P020,Laundry Powder 2kg,Household,Clover,2,89.99,89.99,No,179.98,Medium value,SnapScan
+TXN00115,2026-07-17,2026-07,C0087,BR07,Riverside Mall,Mbombela,Mpumalanga,P016,Boerewors 1kg,Meat,Unilever SA,1,109.99,109.99,No,109.99,Medium value,Cash
+TXN00510,2026-07-17,2026-07,C0008,BR03,V&A Waterfront,Cape Town,Western Cape,P023,Toothpaste 100ml,Personal Care,Tiger Brands,1,29.99,29.99,No,29.99,Low value,Cash
+TXN00069,2026-07-18,2026-07,C0165,BR05,Boardwalk,Gqeberha,Eastern Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,1,85.49,89.99,Yes,85.49,Low value,EFT
+TXN00197,2026-07-18,2026-07,C0086,BR03,V&A Waterfront,Cape Town,Western Cape,P001,White Bread 700g,Bakery,Tiger Brands,1,18.99,18.99,No,18.99,Low value,SnapScan
+TXN00545,2026-07-20,2026-07,C0159,BR08,Mimosa Mall,Bloemfontein,Free State,P004,Cheddar Cheese 900g,Dairy,Clover,6,116.99,129.99,Yes,701.94,High value,EFT
+TXN00061,2026-07-21,2026-07,C0175,BR08,Mimosa Mall,Bloemfontein,Free State,P008,Sunflower Oil 2L,Groceries,Unilever SA,6,75.99,79.99,Yes,455.94,Medium value,SnapScan
+TXN00295,2026-07-22,2026-07,C0043,BR03,V&A Waterfront,Cape Town,Western Cape,P004,Cheddar Cheese 900g,Dairy,Clover,1,116.99,129.99,Yes,116.99,Medium value,SnapScan
+TXN00120,2026-07-23,2026-07,GUEST,BR08,Mimosa Mall,Bloemfontein,Free State,P021,Dishwashing Liquid 750ml,Household,Clover,5,31.34,32.99,Yes,156.7,Medium value,Card
+TXN00371,2026-07-23,2026-07,C0050,BR07,Riverside Mall,Mbombela,Mpumalanga,P025,Body Lotion 400ml,Personal Care,Unilever SA,2,89.99,89.99,No,179.98,Medium value,Card
+TXN00323,2026-07-24,2026-07,C0080,BR06,Mall of the North,Polokwane,Limpopo,P020,Laundry Powder 2kg,Household,Clover,5,89.99,89.99,No,449.95,Medium value,SnapScan
+TXN00299,2026-07-25,2026-07,C0035,BR08,Mimosa Mall,Bloemfontein,Free State,P023,Toothpaste 100ml,Personal Care,Tiger Brands,2,28.49,29.99,Yes,56.98,Low value,SnapScan
+TXN00513,2026-07-25,2026-07,C0096,BR07,Riverside Mall,Mbombela,Mpumalanga,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,2,134.99,149.99,Yes,269.98,Medium value,SnapScan
+TXN00542,2026-07-25,2026-07,C0074,BR01,Sandton City,Johannesburg,Gauteng,P012,Orange Juice 2L,Beverages,Local Farms Co-op,3,39.99,39.99,No,119.97,Medium value,Card
+TXN00593,2026-07-25,2026-07,C0093,BR04,Gateway,Durban,KwaZulu-Natal,P010,Rooibos Tea 80s,Beverages,Tiger Brands,2,44.99,44.99,No,89.98,Low value,Cash
+TXN00500,2026-07-26,2026-07,C0085,BR03,V&A Waterfront,Cape Town,Western Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,37.99,39.99,Yes,37.99,Low value,SnapScan
+TXN00213,2026-07-27,2026-07,C0067,BR02,Menlyn Park,Pretoria,Gauteng,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,6,54.99,54.99,No,329.94,Medium value,Card
+TXN00008,2026-07-28,2026-07,C0024,BR02,Menlyn Park,Pretoria,Gauteng,P012,Orange Juice 2L,Beverages,Local Farms Co-op,6,39.99,39.99,No,239.94,Medium value,Card
+TXN00574,2026-07-28,2026-07,C0157,BR03,V&A Waterfront,Cape Town,Western Cape,P016,Boerewors 1kg,Meat,Unilever SA,4,109.99,109.99,No,439.96,Medium value,Card
+TXN00149,2026-07-29,2026-07,C0172,BR08,Mimosa Mall,Bloemfontein,Free State,P004,Cheddar Cheese 900g,Dairy,Clover,3,116.99,129.99,Yes,350.97,Medium value,EFT
+TXN00121,2026-08-01,2026-08,GUEST,BR04,Gateway,Durban,KwaZulu-Natal,P021,Dishwashing Liquid 750ml,Household,Clover,1,31.34,32.99,Yes,31.34,Low value,SnapScan
+TXN00013,2026-08-03,2026-08,C0151,BR05,Boardwalk,Gqeberha,Eastern Cape,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,3,43.19,47.99,Yes,129.57,Medium value,EFT
+TXN00146,2026-08-03,2026-08,C0159,BR03,V&A Waterfront,Cape Town,Western Cape,P022,Toilet Paper 18s,Household,Pioneer Foods,1,129.99,129.99,No,129.99,Medium value,Cash
+TXN00384,2026-08-03,2026-08,C0147,BR07,Riverside Mall,Mbombela,Mpumalanga,P008,Sunflower Oil 2L,Groceries,Unilever SA,6,71.99,79.99,Yes,431.94,Medium value,EFT
+TXN00433,2026-08-04,2026-08,C0045,BR07,Riverside Mall,Mbombela,Mpumalanga,P021,Dishwashing Liquid 750ml,Household,Clover,2,32.99,32.99,No,65.98,Low value,SnapScan
+TXN00599,2026-08-04,2026-08,C0024,BR04,Gateway,Durban,KwaZulu-Natal,P011,Instant Coffee 200g,Beverages,Clover,2,89.99,99.99,Yes,179.98,Medium value,Card
+TXN00318,2026-08-05,2026-08,C0120,BR02,Menlyn Park,Pretoria,Gauteng,P021,Dishwashing Liquid 750ml,Household,Clover,2,32.99,32.99,No,65.98,Low value,EFT
+TXN00505,2026-08-05,2026-08,C0059,BR02,Menlyn Park,Pretoria,Gauteng,P011,Instant Coffee 200g,Beverages,Clover,2,99.99,99.99,No,199.98,Medium value,Cash
+TXN00031,2026-08-07,2026-08,C0060,BR02,Menlyn Park,Pretoria,Gauteng,P017,Bananas 1kg,Fresh Produce,Clover,3,24.99,24.99,No,74.97,Low value,Cash
+TXN00417,2026-08-08,2026-08,C0069,BR07,Riverside Mall,Mbombela,Mpumalanga,P023,Toothpaste 100ml,Personal Care,Tiger Brands,1,29.99,29.99,No,29.99,Low value,Card
+TXN00483,2026-08-08,2026-08,C0117,BR04,Gateway,Durban,KwaZulu-Natal,P021,Dishwashing Liquid 750ml,Household,Clover,2,31.34,32.99,Yes,62.68,Low value,EFT
+TXN00560,2026-08-08,2026-08,C0120,BR03,V&A Waterfront,Cape Town,Western Cape,P013,Cola 2L,Beverages,Unilever SA,1,26.99,26.99,No,26.99,Low value,Cash
+TXN00528,2026-08-09,2026-08,C0089,BR03,V&A Waterfront,Cape Town,Western Cape,P008,Sunflower Oil 2L,Groceries,Unilever SA,3,79.99,79.99,No,239.97,Medium value,EFT
+TXN00586,2026-08-09,2026-08,C0151,BR03,V&A Waterfront,Cape Town,Western Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,37.99,39.99,Yes,37.99,Low value,Card
+TXN00562,2026-08-10,2026-08,C0174,BR08,Mimosa Mall,Bloemfontein,Free State,P012,Orange Juice 2L,Beverages,Local Farms Co-op,1,39.99,39.99,No,39.99,Low value,SnapScan
+TXN00523,2026-08-11,2026-08,C0118,BR08,Mimosa Mall,Bloemfontein,Free State,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,1,34.99,34.99,No,34.99,Low value,EFT
+TXN00561,2026-08-11,2026-08,C0037,BR04,Gateway,Durban,KwaZulu-Natal,P001,White Bread 700g,Bakery,Tiger Brands,1,18.99,18.99,No,18.99,Low value,Card
+TXN00190,2026-08-12,2026-08,C0175,BR04,Gateway,Durban,KwaZulu-Natal,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,Card
+TXN00222,2026-08-12,2026-08,C0134,BR03,V&A Waterfront,Cape Town,Western Cape,P021,Dishwashing Liquid 750ml,Household,Clover,1,32.99,32.99,No,32.99,Low value,Card
+TXN00263,2026-08-12,2026-08,C0171,BR07,Riverside Mall,Mbombela,Mpumalanga,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,69.99,69.99,No,139.98,Medium value,EFT
+TXN00028,2026-08-13,2026-08,C0018,BR01,Sandton City,Johannesburg,Gauteng,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,47.99,47.99,No,47.99,Low value,Cash
+TXN00059,2026-08-13,2026-08,C0029,BR05,Boardwalk,Gqeberha,Eastern Cape,P021,Dishwashing Liquid 750ml,Household,Clover,6,32.99,32.99,No,197.94,Medium value,Card
+TXN00464,2026-08-13,2026-08,C0024,BR08,Mimosa Mall,Bloemfontein,Free State,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,3,34.99,34.99,No,104.97,Medium value,Card
+TXN00160,2026-08-15,2026-08,C0095,BR03,V&A Waterfront,Cape Town,Western Cape,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,1,142.49,149.99,Yes,142.49,Medium value,EFT
+TXN00424,2026-08-16,2026-08,GUEST,BR04,Gateway,Durban,KwaZulu-Natal,P020,Laundry Powder 2kg,Household,Clover,1,85.49,89.99,Yes,85.49,Low value,SnapScan
+TXN00452,2026-08-16,2026-08,C0049,BR08,Mimosa Mall,Bloemfontein,Free State,P002,Brown Bread 700g,Bakery,Unilever SA,1,15.74,17.49,Yes,15.74,Low value,EFT
+TXN00290,2026-08-17,2026-08,C0125,BR03,V&A Waterfront,Cape Town,Western Cape,P017,Bananas 1kg,Fresh Produce,Clover,4,24.99,24.99,No,99.96,Low value,Card
+TXN00253,2026-08-18,2026-08,C0179,BR04,Gateway,Durban,KwaZulu-Natal,P015,Beef Mince 1kg,Meat,Unilever SA,1,113.99,119.99,Yes,113.99,Medium value,Unknown
+TXN00527,2026-08-18,2026-08,C0019,BR07,Riverside Mall,Mbombela,Mpumalanga,P013,Cola 2L,Beverages,Unilever SA,1,25.64,26.99,Yes,25.64,Low value,SnapScan
+TXN00578,2026-08-18,2026-08,C0167,BR04,Gateway,Durban,KwaZulu-Natal,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,1,52.24,54.99,Yes,52.24,Low value,SnapScan
+TXN00236,2026-08-20,2026-08,C0104,BR07,Riverside Mall,Mbombela,Mpumalanga,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,Cash
+TXN00509,2026-08-21,2026-08,C0178,BR04,Gateway,Durban,KwaZulu-Natal,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,4,109.99,109.99,No,439.96,Medium value,EFT
+TXN00010,2026-08-22,2026-08,C0144,BR07,Riverside Mall,Mbombela,Mpumalanga,P021,Dishwashing Liquid 750ml,Household,Clover,6,32.99,32.99,No,197.94,Medium value,Card
+TXN00043,2026-08-22,2026-08,C0176,BR08,Mimosa Mall,Bloemfontein,Free State,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,1,54.99,54.99,No,54.99,Low value,EFT
+TXN00022,2026-08-23,2026-08,C0012,BR04,Gateway,Durban,KwaZulu-Natal,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,6,62.99,69.99,Yes,377.94,Medium value,SnapScan
+TXN00258,2026-08-23,2026-08,C0057,BR08,Mimosa Mall,Bloemfontein,Free State,P023,Toothpaste 100ml,Personal Care,Tiger Brands,2,29.99,29.99,No,59.98,Low value,Card
+TXN00426,2026-08-25,2026-08,C0154,BR08,Mimosa Mall,Bloemfontein,Free State,P017,Bananas 1kg,Fresh Produce,Clover,3,23.74,24.99,Yes,71.22,Low value,Cash
+TXN00037,2026-08-26,2026-08,C0180,BR06,Mall of the North,Polokwane,Limpopo,P002,Brown Bread 700g,Bakery,Unilever SA,2,17.49,17.49,No,34.98,Low value,Cash
+TXN00579,2026-08-26,2026-08,C0030,BR08,Mimosa Mall,Bloemfontein,Free State,P021,Dishwashing Liquid 750ml,Household,Clover,3,31.34,32.99,Yes,94.02,Low value,Card
+TXN00564,2026-08-27,2026-08,C0024,BR05,Boardwalk,Gqeberha,Eastern Cape,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,47.99,47.99,No,47.99,Low value,SnapScan
+TXN00472,2026-08-28,2026-08,C0099,BR07,Riverside Mall,Mbombela,Mpumalanga,P016,Boerewors 1kg,Meat,Unilever SA,2,109.99,109.99,No,219.98,Medium value,Card
+TXN00206,2026-08-29,2026-08,C0007,BR01,Sandton City,Johannesburg,Gauteng,P008,Sunflower Oil 2L,Groceries,Unilever SA,3,79.99,79.99,No,239.97,Medium value,Card
+TXN00281,2026-08-30,2026-08,C0085,BR05,Boardwalk,Gqeberha,Eastern Cape,P021,Dishwashing Liquid 750ml,Household,Clover,2,32.99,32.99,No,65.98,Low value,SnapScan
+TXN00482,2026-08-31,2026-08,C0142,BR07,Riverside Mall,Mbombela,Mpumalanga,P005,Plain Yoghurt 1kg,Dairy,Clover,1,42.5,42.5,No,42.5,Low value,SnapScan
+TXN00119,2026-09-01,2026-09,C0047,BR02,Menlyn Park,Pretoria,Gauteng,P025,Body Lotion 400ml,Personal Care,Unilever SA,1,89.99,89.99,No,89.99,Low value,EFT
+TXN00354,2026-09-01,2026-09,C0105,BR08,Mimosa Mall,Bloemfontein,Free State,P023,Toothpaste 100ml,Personal Care,Tiger Brands,4,29.99,29.99,No,119.96,Medium value,SnapScan
+TXN00364,2026-09-01,2026-09,C0109,BR08,Mimosa Mall,Bloemfontein,Free State,P016,Boerewors 1kg,Meat,Unilever SA,4,109.99,109.99,No,439.96,Medium value,EFT
+TXN00434,2026-09-01,2026-09,C0133,BR03,V&A Waterfront,Cape Town,Western Cape,P004,Cheddar Cheese 900g,Dairy,Clover,2,129.99,129.99,No,259.98,Medium value,Unknown
+TXN00012,2026-09-02,2026-09,GUEST,BR07,Riverside Mall,Mbombela,Mpumalanga,P001,White Bread 700g,Bakery,Tiger Brands,2,17.09,18.99,Yes,34.18,Low value,SnapScan
+TXN00076,2026-09-02,2026-09,C0164,BR03,V&A Waterfront,Cape Town,Western Cape,P010,Rooibos Tea 80s,Beverages,Tiger Brands,4,42.74,44.99,Yes,170.96,Medium value,Card
+TXN00306,2026-09-03,2026-09,C0065,BR08,Mimosa Mall,Bloemfontein,Free State,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,47.99,47.99,No,47.99,Low value,Cash
+TXN00359,2026-09-03,2026-09,C0024,BR03,V&A Waterfront,Cape Town,Western Cape,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,2,39.99,39.99,No,79.98,Low value,EFT
+TXN00461,2026-09-04,2026-09,C0041,BR03,V&A Waterfront,Cape Town,Western Cape,P020,Laundry Powder 2kg,Household,Clover,4,89.99,89.99,No,359.96,Medium value,EFT
+TXN00021,2026-09-05,2026-09,GUEST,BR01,Sandton City,Johannesburg,Gauteng,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,1,54.99,54.99,No,54.99,Low value,EFT
+TXN00201,2026-09-05,2026-09,C0098,BR04,Gateway,Durban,KwaZulu-Natal,P017,Bananas 1kg,Fresh Produce,Clover,1,23.74,24.99,Yes,23.74,Low value,Cash
+TXN00437,2026-09-05,2026-09,C0163,BR03,V&A Waterfront,Cape Town,Western Cape,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,1,109.99,109.99,No,109.99,Medium value,SnapScan
+TXN00278,2026-09-06,2026-09,C0178,BR04,Gateway,Durban,KwaZulu-Natal,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,5,69.99,69.99,No,349.95,Medium value,Card
+TXN00311,2026-09-06,2026-09,C0167,BR03,V&A Waterfront,Cape Town,Western Cape,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,75.99,79.99,Yes,75.99,Low value,Cash
+TXN00418,2026-09-07,2026-09,C0019,BR04,Gateway,Durban,KwaZulu-Natal,P003,Full Cream Milk 2L,Dairy,Unilever SA,1,36.99,36.99,No,36.99,Low value,Cash
+TXN00450,2026-09-07,2026-09,C0169,BR08,Mimosa Mall,Bloemfontein,Free State,P016,Boerewors 1kg,Meat,Unilever SA,6,98.99,109.99,Yes,593.94,High value,SnapScan
+TXN00224,2026-09-08,2026-09,C0018,BR01,Sandton City,Johannesburg,Gauteng,P002,Brown Bread 700g,Bakery,Unilever SA,2,16.62,17.49,Yes,33.24,Low value,EFT
+TXN00272,2026-09-08,2026-09,C0020,BR02,Menlyn Park,Pretoria,Gauteng,P011,Instant Coffee 200g,Beverages,Clover,1,99.99,99.99,No,99.99,Low value,EFT
+TXN00553,2026-09-08,2026-09,C0107,BR05,Boardwalk,Gqeberha,Eastern Cape,P015,Beef Mince 1kg,Meat,Unilever SA,6,113.99,119.99,Yes,683.94,High value,Card
+TXN00341,2026-09-09,2026-09,C0083,BR05,Boardwalk,Gqeberha,Eastern Cape,P010,Rooibos Tea 80s,Beverages,Tiger Brands,1,40.49,44.99,Yes,40.49,Low value,Card
+TXN00503,2026-09-09,2026-09,C0159,BR01,Sandton City,Johannesburg,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,3,69.99,69.99,No,209.97,Medium value,Cash
+TXN00045,2026-09-10,2026-09,C0009,BR02,Menlyn Park,Pretoria,Gauteng,P012,Orange Juice 2L,Beverages,Local Farms Co-op,6,37.99,39.99,Yes,227.94,Medium value,EFT
+TXN00348,2026-09-10,2026-09,C0055,BR08,Mimosa Mall,Bloemfontein,Free State,P012,Orange Juice 2L,Beverages,Local Farms Co-op,2,37.99,39.99,Yes,75.98,Low value,EFT
+TXN00154,2026-09-11,2026-09,C0019,BR04,Gateway,Durban,KwaZulu-Natal,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,6,69.99,69.99,No,419.94,Medium value,Cash
+TXN00444,2026-09-11,2026-09,C0074,BR07,Riverside Mall,Mbombela,Mpumalanga,P023,Toothpaste 100ml,Personal Care,Tiger Brands,4,29.99,29.99,No,119.96,Medium value,SnapScan
+TXN00453,2026-09-11,2026-09,C0160,BR06,Mall of the North,Polokwane,Limpopo,P001,White Bread 700g,Bakery,Tiger Brands,1,17.09,18.99,Yes,17.09,Low value,SnapScan
+TXN00233,2026-09-12,2026-09,C0171,BR02,Menlyn Park,Pretoria,Gauteng,P005,Plain Yoghurt 1kg,Dairy,Clover,1,42.5,42.5,No,42.5,Low value,SnapScan
+TXN00395,2026-09-12,2026-09,C0031,BR01,Sandton City,Johannesburg,Gauteng,P023,Toothpaste 100ml,Personal Care,Tiger Brands,5,29.99,29.99,No,149.95,Medium value,SnapScan
+TXN00447,2026-09-12,2026-09,C0081,BR02,Menlyn Park,Pretoria,Gauteng,P025,Body Lotion 400ml,Personal Care,Unilever SA,5,89.99,89.99,No,449.95,Medium value,EFT
+TXN00307,2026-09-14,2026-09,C0121,BR08,Mimosa Mall,Bloemfontein,Free State,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,4,39.99,39.99,No,159.96,Medium value,Cash
+TXN00401,2026-09-14,2026-09,C0157,BR08,Mimosa Mall,Bloemfontein,Free State,P010,Rooibos Tea 80s,Beverages,Tiger Brands,5,42.74,44.99,Yes,213.7,Medium value,Cash
+TXN00569,2026-09-14,2026-09,C0150,BR03,V&A Waterfront,Cape Town,Western Cape,P001,White Bread 700g,Bakery,Tiger Brands,3,18.99,18.99,No,56.97,Low value,SnapScan
+TXN00108,2026-09-15,2026-09,C0105,BR01,Sandton City,Johannesburg,Gauteng,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,5,39.99,39.99,No,199.95,Medium value,Card
+TXN00234,2026-09-15,2026-09,C0174,BR03,V&A Waterfront,Cape Town,Western Cape,P022,Toilet Paper 18s,Household,Pioneer Foods,1,123.49,129.99,Yes,123.49,Medium value,Card
+TXN00471,2026-09-15,2026-09,C0117,BR01,Sandton City,Johannesburg,Gauteng,P016,Boerewors 1kg,Meat,Unilever SA,1,109.99,109.99,No,109.99,Medium value,Card
+TXN00537,2026-09-16,2026-09,C0180,BR01,Sandton City,Johannesburg,Gauteng,P025,Body Lotion 400ml,Personal Care,Unilever SA,4,89.99,89.99,No,359.96,Medium value,EFT
+TXN00541,2026-09-16,2026-09,C0156,BR02,Menlyn Park,Pretoria,Gauteng,P003,Full Cream Milk 2L,Dairy,Unilever SA,2,36.99,36.99,No,73.98,Low value,SnapScan
+TXN00557,2026-09-16,2026-09,C0043,BR04,Gateway,Durban,KwaZulu-Natal,P002,Brown Bread 700g,Bakery,Unilever SA,2,15.74,17.49,Yes,31.48,Low value,EFT
+TXN00185,2026-09-17,2026-09,C0095,BR04,Gateway,Durban,KwaZulu-Natal,P023,Toothpaste 100ml,Personal Care,Tiger Brands,2,29.99,29.99,No,59.98,Low value,Card
+TXN00219,2026-09-17,2026-09,C0099,BR08,Mimosa Mall,Bloemfontein,Free State,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,4,134.99,149.99,Yes,539.96,High value,Card
+TXN00595,2026-09-17,2026-09,C0140,BR01,Sandton City,Johannesburg,Gauteng,P002,Brown Bread 700g,Bakery,Unilever SA,6,17.49,17.49,No,104.94,Medium value,EFT
+TXN00379,2026-09-18,2026-09,C0071,BR08,Mimosa Mall,Bloemfontein,Free State,P022,Toilet Paper 18s,Household,Pioneer Foods,5,129.99,129.99,No,649.95,High value,Cash
+TXN00425,2026-09-18,2026-09,C0113,BR04,Gateway,Durban,KwaZulu-Natal,P020,Laundry Powder 2kg,Household,Clover,3,80.99,89.99,Yes,242.97,Medium value,Cash
+TXN00480,2026-09-18,2026-09,C0138,BR07,Riverside Mall,Mbombela,Mpumalanga,P010,Rooibos Tea 80s,Beverages,Tiger Brands,5,42.74,44.99,Yes,213.7,Medium value,SnapScan
+TXN00200,2026-09-19,2026-09,GUEST,BR08,Mimosa Mall,Bloemfontein,Free State,P012,Orange Juice 2L,Beverages,Local Farms Co-op,1,37.99,39.99,Yes,37.99,Low value,Cash
+TXN00241,2026-09-19,2026-09,C0114,BR03,V&A Waterfront,Cape Town,Western Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,2,85.49,89.99,Yes,170.98,Medium value,Card
+TXN00297,2026-09-19,2026-09,C0101,BR02,Menlyn Park,Pretoria,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,1,69.99,69.99,No,69.99,Low value,Cash
+TXN00589,2026-09-19,2026-09,GUEST,BR04,Gateway,Durban,KwaZulu-Natal,P005,Plain Yoghurt 1kg,Dairy,Clover,5,42.5,42.5,No,212.5,Medium value,Cash
+TXN00404,2026-09-20,2026-09,C0041,BR03,V&A Waterfront,Cape Town,Western Cape,P010,Rooibos Tea 80s,Beverages,Tiger Brands,1,44.99,44.99,No,44.99,Low value,Card
+TXN00412,2026-09-20,2026-09,C0019,BR07,Riverside Mall,Mbombela,Mpumalanga,P016,Boerewors 1kg,Meat,Unilever SA,1,98.99,109.99,Yes,98.99,Low value,Card
+TXN00491,2026-09-20,2026-09,C0033,BR04,Gateway,Durban,KwaZulu-Natal,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,6,69.99,69.99,No,419.94,Medium value,EFT
+TXN00590,2026-09-20,2026-09,C0177,BR05,Boardwalk,Gqeberha,Eastern Cape,P010,Rooibos Tea 80s,Beverages,Tiger Brands,1,44.99,44.99,No,44.99,Low value,EFT
+TXN00245,2026-09-21,2026-09,GUEST,BR01,Sandton City,Johannesburg,Gauteng,P022,Toilet Paper 18s,Household,Pioneer Foods,1,116.99,129.99,Yes,116.99,Medium value,Card
+TXN00443,2026-09-21,2026-09,C0106,BR04,Gateway,Durban,KwaZulu-Natal,P016,Boerewors 1kg,Meat,Unilever SA,6,104.49,109.99,Yes,626.94,High value,SnapScan
+TXN00492,2026-09-21,2026-09,C0026,BR06,Mall of the North,Polokwane,Limpopo,P002,Brown Bread 700g,Bakery,Unilever SA,2,17.49,17.49,No,34.98,Low value,SnapScan
+TXN00493,2026-09-21,2026-09,C0026,BR03,V&A Waterfront,Cape Town,Western Cape,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,1,98.99,109.99,Yes,98.99,Low value,SnapScan
+TXN00298,2026-09-22,2026-09,C0022,BR02,Menlyn Park,Pretoria,Gauteng,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,43.19,47.99,Yes,43.19,Low value,SnapScan
+TXN00391,2026-09-22,2026-09,C0019,BR02,Menlyn Park,Pretoria,Gauteng,P023,Toothpaste 100ml,Personal Care,Tiger Brands,2,26.99,29.99,Yes,53.98,Low value,Cash
+TXN00546,2026-09-22,2026-09,C0174,BR03,V&A Waterfront,Cape Town,Western Cape,P013,Cola 2L,Beverages,Unilever SA,4,26.99,26.99,No,107.96,Medium value,Card
+TXN00077,2026-09-24,2026-09,C0040,BR04,Gateway,Durban,KwaZulu-Natal,P020,Laundry Powder 2kg,Household,Clover,1,85.49,89.99,Yes,85.49,Low value,EFT
+TXN00477,2026-09-24,2026-09,C0001,BR01,Sandton City,Johannesburg,Gauteng,P005,Plain Yoghurt 1kg,Dairy,Clover,5,42.5,42.5,No,212.5,Medium value,EFT
+TXN00242,2026-09-25,2026-09,C0131,BR08,Mimosa Mall,Bloemfontein,Free State,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,62.99,69.99,Yes,125.98,Medium value,SnapScan
+TXN00376,2026-09-25,2026-09,C0093,BR03,V&A Waterfront,Cape Town,Western Cape,P022,Toilet Paper 18s,Household,Pioneer Foods,1,129.99,129.99,No,129.99,Medium value,Card
+TXN00460,2026-09-26,2026-09,C0162,BR02,Menlyn Park,Pretoria,Gauteng,P001,White Bread 700g,Bakery,Tiger Brands,4,18.99,18.99,No,75.96,Low value,Card
+TXN00487,2026-09-26,2026-09,C0012,BR02,Menlyn Park,Pretoria,Gauteng,P020,Laundry Powder 2kg,Household,Clover,2,89.99,89.99,No,179.98,Medium value,EFT
+TXN00296,2026-09-27,2026-09,C0033,BR02,Menlyn Park,Pretoria,Gauteng,P009,White Sugar 2.5kg,Groceries,Pioneer Foods,6,52.24,54.99,Yes,313.44,Medium value,Cash
+TXN00049,2026-09-28,2026-09,C0055,BR04,Gateway,Durban,KwaZulu-Natal,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,1,104.49,109.99,Yes,104.49,Medium value,SnapScan
+TXN00078,2026-09-28,2026-09,C0042,BR02,Menlyn Park,Pretoria,Gauteng,P006,Maize Meal 10kg,Groceries,Local Farms Co-op,6,109.99,109.99,No,659.94,High value,Cash
+TXN00449,2026-09-28,2026-09,C0104,BR06,Mall of the North,Polokwane,Limpopo,P005,Plain Yoghurt 1kg,Dairy,Clover,1,42.5,42.5,No,42.5,Low value,Cash
+TXN00080,2026-09-29,2026-09,C0126,BR07,Riverside Mall,Mbombela,Mpumalanga,P003,Full Cream Milk 2L,Dairy,Unilever SA,2,36.99,36.99,No,73.98,Low value,Cash
+TXN00289,2026-09-29,2026-09,C0138,BR04,Gateway,Durban,KwaZulu-Natal,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,62.99,69.99,Yes,125.98,Medium value,Unknown
+TXN00543,2026-09-29,2026-09,C0156,BR05,Boardwalk,Gqeberha,Eastern Cape,P004,Cheddar Cheese 900g,Dairy,Clover,6,129.99,129.99,No,779.94,High value,EFT
+TXN00195,2026-09-30,2026-09,C0046,BR08,Mimosa Mall,Bloemfontein,Free State,P010,Rooibos Tea 80s,Beverages,Tiger Brands,6,44.99,44.99,No,269.94,Medium value,SnapScan
+TXN00103,2026-10-01,2026-10,C0019,BR07,Riverside Mall,Mbombela,Mpumalanga,P021,Dishwashing Liquid 750ml,Household,Clover,2,29.69,32.99,Yes,59.38,Low value,Card
+TXN00324,2026-10-03,2026-10,C0102,BR04,Gateway,Durban,KwaZulu-Natal,P021,Dishwashing Liquid 750ml,Household,Clover,1,31.34,32.99,Yes,31.34,Low value,Card
+TXN00533,2026-10-03,2026-10,C0124,BR01,Sandton City,Johannesburg,Gauteng,P015,Beef Mince 1kg,Meat,Unilever SA,1,107.99,119.99,Yes,107.99,Medium value,Cash
+TXN00382,2026-10-04,2026-10,C0164,BR03,V&A Waterfront,Cape Town,Western Cape,P011,Instant Coffee 200g,Beverages,Clover,1,94.99,99.99,Yes,94.99,Low value,SnapScan
+TXN00132,2026-10-05,2026-10,C0109,BR01,Sandton City,Johannesburg,Gauteng,P012,Orange Juice 2L,Beverages,Local Farms Co-op,6,39.99,39.99,No,239.94,Medium value,SnapScan
+TXN00089,2026-10-06,2026-10,C0068,BR04,Gateway,Durban,KwaZulu-Natal,P022,Toilet Paper 18s,Household,Pioneer Foods,2,129.99,129.99,No,259.98,Medium value,SnapScan
+TXN00276,2026-10-06,2026-10,C0036,BR04,Gateway,Durban,KwaZulu-Natal,P016,Boerewors 1kg,Meat,Unilever SA,2,109.99,109.99,No,219.98,Medium value,Card
+TXN00473,2026-10-06,2026-10,C0154,BR01,Sandton City,Johannesburg,Gauteng,P016,Boerewors 1kg,Meat,Unilever SA,1,104.49,109.99,Yes,104.49,Medium value,Card
+TXN00073,2026-10-07,2026-10,C0068,BR05,Boardwalk,Gqeberha,Eastern Cape,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,Card
+TXN00279,2026-10-07,2026-10,C0055,BR08,Mimosa Mall,Bloemfontein,Free State,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,2,34.99,34.99,No,69.98,Low value,Cash
+TXN00006,2026-10-08,2026-10,C0152,BR08,Mimosa Mall,Bloemfontein,Free State,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,6,69.99,69.99,No,419.94,Medium value,SnapScan
+TXN00102,2026-10-08,2026-10,C0009,BR06,Mall of the North,Polokwane,Limpopo,P020,Laundry Powder 2kg,Household,Clover,4,89.99,89.99,No,359.96,Medium value,EFT
+TXN00285,2026-10-08,2026-10,GUEST,BR06,Mall of the North,Polokwane,Limpopo,P017,Bananas 1kg,Fresh Produce,Clover,2,24.99,24.99,No,49.98,Low value,SnapScan
+TXN00035,2026-10-09,2026-10,C0091,BR05,Boardwalk,Gqeberha,Eastern Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,3,89.99,89.99,No,269.97,Medium value,Card
+TXN00081,2026-10-09,2026-10,C0029,BR07,Riverside Mall,Mbombela,Mpumalanga,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,6,34.99,34.99,No,209.94,Medium value,EFT
+TXN00342,2026-10-11,2026-10,C0023,BR04,Gateway,Durban,KwaZulu-Natal,P016,Boerewors 1kg,Meat,Unilever SA,1,109.99,109.99,No,109.99,Medium value,EFT
+TXN00047,2026-10-12,2026-10,C0017,BR03,V&A Waterfront,Cape Town,Western Cape,P005,Plain Yoghurt 1kg,Dairy,Clover,2,42.5,42.5,No,85.0,Low value,Card
+TXN00105,2026-10-12,2026-10,C0055,BR02,Menlyn Park,Pretoria,Gauteng,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,4,149.99,149.99,No,599.96,High value,Card
+TXN00396,2026-10-12,2026-10,C0156,BR05,Boardwalk,Gqeberha,Eastern Cape,P004,Cheddar Cheese 900g,Dairy,Clover,5,116.99,129.99,Yes,584.95,High value,Card
+TXN00131,2026-10-13,2026-10,C0117,BR06,Mall of the North,Polokwane,Limpopo,P004,Cheddar Cheese 900g,Dairy,Clover,2,129.99,129.99,No,259.98,Medium value,EFT
+TXN00204,2026-10-13,2026-10,C0090,BR01,Sandton City,Johannesburg,Gauteng,P024,Bath Soap 4x150g,Personal Care,Local Farms Co-op,1,35.99,39.99,Yes,35.99,Low value,EFT
+TXN00532,2026-10-13,2026-10,C0051,BR08,Mimosa Mall,Bloemfontein,Free State,P011,Instant Coffee 200g,Beverages,Clover,6,99.99,99.99,No,599.94,High value,SnapScan
+TXN00265,2026-10-14,2026-10,C0141,BR06,Mall of the North,Polokwane,Limpopo,P011,Instant Coffee 200g,Beverages,Clover,1,99.99,99.99,No,99.99,Low value,SnapScan
+TXN00052,2026-10-16,2026-10,C0036,BR01,Sandton City,Johannesburg,Gauteng,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,6,47.99,47.99,No,287.94,Medium value,Card
+TXN00244,2026-10-16,2026-10,C0073,BR01,Sandton City,Johannesburg,Gauteng,P015,Beef Mince 1kg,Meat,Unilever SA,4,119.99,119.99,No,479.96,Medium value,Unknown
+TXN00287,2026-10-16,2026-10,C0091,BR01,Sandton City,Johannesburg,Gauteng,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,4,149.99,149.99,No,599.96,High value,EFT
+TXN00259,2026-10-17,2026-10,C0179,BR08,Mimosa Mall,Bloemfontein,Free State,P015,Beef Mince 1kg,Meat,Unilever SA,1,119.99,119.99,No,119.99,Medium value,SnapScan
+TXN00273,2026-10-17,2026-10,C0061,BR02,Menlyn Park,Pretoria,Gauteng,P003,Full Cream Milk 2L,Dairy,Unilever SA,1,36.99,36.99,No,36.99,Low value,EFT
+TXN00508,2026-10-17,2026-10,C0114,BR07,Riverside Mall,Mbombela,Mpumalanga,P018,Apples 1.5kg,Fresh Produce,Tiger Brands,5,31.49,34.99,Yes,157.45,Medium value,Card
+TXN00203,2026-10-18,2026-10,C0052,BR02,Menlyn Park,Pretoria,Gauteng,P020,Laundry Powder 2kg,Household,Clover,1,89.99,89.99,No,89.99,Low value,SnapScan
+TXN00431,2026-10-18,2026-10,C0173,BR04,Gateway,Durban,KwaZulu-Natal,P021,Dishwashing Liquid 750ml,Household,Clover,1,32.99,32.99,No,32.99,Low value,EFT
+TXN00090,2026-10-19,2026-10,C0055,BR06,Mall of the North,Polokwane,Limpopo,P022,Toilet Paper 18s,Household,Pioneer Foods,2,129.99,129.99,No,259.98,Medium value,Card
+TXN00095,2026-10-19,2026-10,C0058,BR04,Gateway,Durban,KwaZulu-Natal,P005,Plain Yoghurt 1kg,Dairy,Clover,5,40.38,42.5,Yes,201.9,Medium value,Cash
+TXN00152,2026-10-19,2026-10,C0172,BR07,Riverside Mall,Mbombela,Mpumalanga,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,3,149.99,149.99,No,449.97,Medium value,EFT
+TXN00393,2026-10-19,2026-10,C0145,BR05,Boardwalk,Gqeberha,Eastern Cape,P017,Bananas 1kg,Fresh Produce,Clover,1,24.99,24.99,No,24.99,Low value,EFT
+TXN00456,2026-10-19,2026-10,C0069,BR08,Mimosa Mall,Bloemfontein,Free State,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,1,47.99,47.99,No,47.99,Low value,Card
+TXN00518,2026-10-19,2026-10,C0021,BR05,Boardwalk,Gqeberha,Eastern Cape,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,1,134.99,149.99,Yes,134.99,Medium value,SnapScan
+TXN00140,2026-10-20,2026-10,C0048,BR06,Mall of the North,Polokwane,Limpopo,P013,Cola 2L,Beverages,Unilever SA,1,25.64,26.99,Yes,25.64,Low value,Cash
+TXN00172,2026-10-20,2026-10,C0176,BR08,Mimosa Mall,Bloemfontein,Free State,P017,Bananas 1kg,Fresh Produce,Clover,1,24.99,24.99,No,24.99,Low value,EFT
+TXN00194,2026-10-20,2026-10,C0061,BR05,Boardwalk,Gqeberha,Eastern Cape,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,2,69.99,69.99,No,139.98,Medium value,Card
+TXN00027,2026-10-22,2026-10,C0148,BR07,Riverside Mall,Mbombela,Mpumalanga,P007,Long Grain Rice 2kg,Groceries,Tiger Brands,2,43.19,47.99,Yes,86.38,Low value,Card
+TXN00055,2026-10-23,2026-10,C0150,BR08,Mimosa Mall,Bloemfontein,Free State,P013,Cola 2L,Beverages,Unilever SA,1,26.99,26.99,No,26.99,Low value,SnapScan
+TXN00403,2026-10-23,2026-10,C0068,BR04,Gateway,Durban,KwaZulu-Natal,P011,Instant Coffee 200g,Beverages,Clover,2,89.99,99.99,Yes,179.98,Medium value,Cash
+TXN00254,2026-10-24,2026-10,C0127,BR05,Boardwalk,Gqeberha,Eastern Cape,P005,Plain Yoghurt 1kg,Dairy,Clover,2,42.5,42.5,No,85.0,Low value,SnapScan
+TXN00125,2026-10-25,2026-10,GUEST,BR01,Sandton City,Johannesburg,Gauteng,P019,Potatoes 7kg,Fresh Produce,Local Farms Co-op,3,62.99,69.99,Yes,188.97,Medium value,Unknown
+TXN00208,2026-10-25,2026-10,C0072,BR04,Gateway,Durban,KwaZulu-Natal,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,79.99,79.99,No,79.99,Low value,Cash
+TXN00585,2026-10-25,2026-10,C0095,BR02,Menlyn Park,Pretoria,Gauteng,P008,Sunflower Oil 2L,Groceries,Unilever SA,1,79.99,79.99,No,79.99,Low value,SnapScan
+TXN00288,2026-10-27,2026-10,C0100,BR01,Sandton City,Johannesburg,Gauteng,P022,Toilet Paper 18s,Household,Pioneer Foods,1,129.99,129.99,No,129.99,Medium value,SnapScan
+TXN00538,2026-10-27,2026-10,C0006,BR01,Sandton City,Johannesburg,Gauteng,P014,Chicken Braai Pack 2kg,Meat,Unilever SA,1,149.99,149.99,No,149.99,Medium value,SnapScan
+TXN00588,2026-10-28,2026-10,C0126,BR03,V&A Waterfront,Cape Town,Western Cape,P025,Body Lotion 400ml,Personal Care,Unilever SA,4,85.49,89.99,Yes,341.96,Medium value,SnapScan
+TXN00018,2026-10-29,2026-10,C0087,BR02,Menlyn Park,Pretoria,Gauteng,P022,Toilet Paper 18s,Household,Pioneer Foods,5,129.99,129.99,No,649.95,High value,Cash
+TXN00096,2026-10-30,2026-10,C0087,BR08,Mimosa Mall,Bloemfontein,Free State,P020,Laundry Powder 2kg,Household,Clover,4,85.49,89.99,Yes,341.96,Medium value,Cash
+TXN00220,2026-10-30,2026-10,C0066,BR03,V&A Waterfront,Cape Town,Western Cape,P022,Toilet Paper 18s,Household,Pioneer Foods,3,129.99,129.99,No,389.97,Medium value,Cash
+TXN00113,2026-10-31,2026-10,C0014,BR07,Riverside Mall,Mbombela,Mpumalanga,P002,Brown Bread 700g,Bakery,Unilever SA,5,16.62,17.49,Yes,83.1,Low value,Cash

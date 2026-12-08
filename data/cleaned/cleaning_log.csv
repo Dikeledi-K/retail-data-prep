@@ -1,0 +1,6 @@
+Step,Description,Rows_Before,Rows_After,Rows_Removed,Values_Changed
+Format & types,"Standardised IDs, payment methods, quantities, prices (R / comma), dates, categories, provinces",625,625,0,62
+Duplicates,Removed duplicate transactions (exact rows and repeated Transaction_IDs),625,600,25,0
+Missing values,"Filled {'Customer_ID': 30, 'Payment_Method': 22, 'Unit_Price': 18}; dropped rows with no Quantity or Date",600,587,13,70
+Invalid values,"Replaced zero/negative prices with list price; removed invalid quantities, future dates, unknown branches",587,573,14,4
+Combine sources,Joined sales (CSV) to products (Excel) and branches (JSON),573,573,0,0

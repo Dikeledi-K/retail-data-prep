@@ -1,0 +1,15 @@
+Transaction_ID,Date,Customer_ID,Branch_ID,Product_ID,Quantity,Unit_Price,Payment_Method,Quantity_Check
+TXN00032,2026-01-29,C0098,BR01,P017,999.0,22.49,EFT,Invalid: unrealistically large
+TXN00301,2026-03-19,C0067,BR06,P008,-1.0,71.99,SnapScan,Invalid: zero or negative
+TXN00159,2026-07-23,C0018,BR99,P020,2.0,80.99,Card,Valid
+TXN00210,2026-02-03,C0165,BR99,P013,2.0,26.99,SnapScan,Valid
+TXN00293,2026-05-08,C0100,BR06,P005,-1.0,38.25,EFT,Invalid: zero or negative
+TXN00497,2026-05-25,GUEST,BR03,P004,480.0,129.99,EFT,Invalid: unrealistically large
+TXN00313,2026-02-12,C0052,BR99,P018,2.0,31.49,Cash,Valid
+TXN00530,2026-04-14,C0177,BR07,P016,-2.0,98.99,EFT,Invalid: zero or negative
+TXN00017,2026-01-10,C0040,BR03,P009,0.0,54.99,Card,Invalid: zero or negative
+TXN00496,2027-03-15,C0020,BR06,P016,1.0,109.99,Unknown,Valid
+TXN00170,2026-03-28,C0155,BR07,P025,0.0,80.99,Card,Invalid: zero or negative
+TXN00252,2027-12-31,C0162,BR02,P024,2.0,35.99,Card,Valid
+TXN00567,2026-01-22,C0117,BR02,P011,250.0,99.99,EFT,Invalid: unrealistically large
+TXN00475,2026-07-08,C0107,BR01,P014,-3.0,134.99,EFT,Invalid: zero or negative
