@@ -34,8 +34,18 @@ import pandas as pd
 pd.set_option("display.max_columns", 20)
 pd.set_option("display.width", 140)
 
-# Folder locations (the notebook lives in /notebooks, data in /data)
-BASE_DIR = Path.cwd().parent if Path.cwd().name == "notebooks" else Path.cwd()
+# Folder locations: find the project folder that contains data/raw,
+# whether the notebook is run from the project root or from /notebooks
+def find_project_root(start=Path.cwd()):
+    for folder in [start, *start.parents]:
+        if (folder / "data" / "raw").is_dir():
+            return folder
+    raise FileNotFoundError(
+        "Could not find the data/raw folder. Open this notebook from inside the "
+        "retail-data-prep project folder (clone or download the GitHub repository)."
+    )
+
+BASE_DIR = find_project_root()
 RAW_DIR = BASE_DIR / "data" / "raw"
 CLEAN_DIR = BASE_DIR / "data" / "cleaned"
 CLEAN_DIR.mkdir(parents=True, exist_ok=True)
