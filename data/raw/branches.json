@@ -1,0 +1,61 @@
+{
+  "company": "Mzansi Retail Group",
+  "branches": [
+    {
+      "Branch_ID": "BR01",
+      "Branch_Name": "Sandton City",
+      "City": "Johannesburg",
+      "Province": "Gauteng",
+      "Opened": "2015-03-01"
+    },
+    {
+      "Branch_ID": "BR02",
+      "Branch_Name": "Menlyn Park",
+      "City": "Pretoria",
+      "Province": "GP",
+      "Opened": "2016-07-15"
+    },
+    {
+      "Branch_ID": "BR03",
+      "Branch_Name": "V&A Waterfront",
+      "City": "Cape Town",
+      "Province": "Western Cape",
+      "Opened": "2014-11-20"
+    },
+    {
+      "Branch_ID": "BR04",
+      "Branch_Name": "Gateway",
+      "City": "Durban",
+      "Province": "KZN",
+      "Opened": "2017-02-10"
+    },
+    {
+      "Branch_ID": "BR05",
+      "Branch_Name": "Boardwalk",
+      "City": "Gqeberha",
+      "Province": "Eastern Cape",
+      "Opened": "2018-09-05"
+    },
+    {
+      "Branch_ID": "BR06",
+      "Branch_Name": "Mall of the North",
+      "City": "Polokwane",
+      "Province": "limpopo",
+      "Opened": "2019-04-12"
+    },
+    {
+      "Branch_ID": "BR07",
+      "Branch_Name": "Riverside Mall",
+      "City": "Mbombela",
+      "Province": "Mpumalanga",
+      "Opened": "2020-08-01"
+    },
+    {
+      "Branch_ID": "BR08",
+      "Branch_Name": "Mimosa Mall",
+      "City": "Bloemfontein",
+      "Province": "Free State",
+      "Opened": null
+    }
+  ]
+}
